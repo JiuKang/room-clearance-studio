@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>家具能否摆进户型 · 栖尺</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="field.css">
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#11614e"/><path d="M7 28V14L18 7l11 7v14M12 28V17l6-4 6 4v11M7 27h22M12 21h12M17 21v3m4-3v3" fill="none" stroke="#fcfffc" stroke-width="2.1" stroke-linejoin="round"/></svg>栖尺</div>
+  <h1>家具试摆</h1>
+  <span id="edited" class="sub"></span>
+  <nav aria-label="文件操作">
+    <button id="help" data-icon="help" aria-label="使用说明"><span>使用说明</span></button>
+    <button id="openPlan" data-icon="folder" title="导入已保存的 JSON" aria-label="导入方案"><span>导入</span></button>
+    <input type="file" id="importFile" accept=".json,application/json" hidden>
+    <button id="compare" data-icon="compare" class="outlined" aria-label="方案对比">对比<span>摆法</span></button>
+    <button id="export" data-icon="export" class="outlined" aria-label="导出图纸"><span>导出图纸</span></button>
+    <button id="takeSheet" data-icon="sheet" aria-label="带看单" title="生成带看核对单" class="outlined"><span>带看单</span></button>
+    <button id="save" data-icon="save" class="primary">保存方案</button>
+  </nav>
+</header>
+<main>
+  <section id="studio" aria-label="户型编辑">
+    <div class="tools">
+      <div class="roomPick"><label class="plans"><i data-icon="layers"></i><select aria-label="切换户型示例" id="scenes"></select><i data-icon="down"></i></label><button id="editRoom" title="编辑房间、门洞和固定柱" aria-label="编辑户型" data-icon="room"><span>改户型</span></button></div>
+      <div class="cluster">
+        <button data-icon="undo" id="undo" title="撤销 (Ctrl / ⌘ Z)" aria-label="撤销"></button>
+        <button data-icon="redo" id="redo" title="重做 (Ctrl / ⌘ Shift Z)" aria-label="重做"></button>
+        <button data-icon="reset" id="reset" title="重置当前户型" aria-label="重置当前户型"><span>重置</span></button>
+      </div>
+      <div class="cluster displayOpts">
+        <button id="viewPlan" aria-label="平面编辑" data-icon="plan" aria-pressed="true">平面</button>
+        <button id="viewAxon" aria-label="立体预览" data-icon="cube" aria-pressed="false">立体</button>
+      </div>
+      <div class="cluster drawingOpts">
+        <button data-icon="grid" id="grid" aria-pressed="false" title="10 cm 网格" aria-label="网格"><span>网格</span></button>
+        <button data-icon="rotate" id="turnView" title="转动视点 90°" aria-label="转动视点" hidden><span>转向</span></button>
+        <button data-icon="route" id="route" aria-pressed="true" title="切换通道显示" aria-label="通道"><span>通道</span></button>
+      </div>
+    </div>
+    <div class="paper" id="paper">
+      <div class="annotation" id="size"></div>
+      <div class="north" aria-label="上北下南"><svg viewBox="0 0 36 52" width="32" height="46" aria-hidden="true"><text x="18" y="12" font-weight="600" text-anchor="middle" font-size="12" fill="currentColor">N</text><path d="M18 17 9 43 18 38 27 43Z" fill="white" stroke="currentColor" stroke-width="1.5"/><path d="M18 17 9 43 18 38Z" fill="currentColor"/></svg></div>
+      <div class="art">
+        <svg id="drawing" xmlns="http://www.w3.org/2000/svg" aria-label="按比例绘制的户型。可拖动家具或从清单选择。" role="group" tabindex="0"></svg>
+        <svg id="axon" xmlns="http://www.w3.org/2000/svg" role="group" tabindex="0" aria-label="轴测家具示意，平面编辑可拖动" hidden></svg>
+      </div>
+      <div id="toast" role="status" hidden></div>
+      <div class="guide"><i data-icon="hand"></i><span id="hint"></span></div>
+    </div>
+    <div class="foot">
+      <div class="cluster zoom" role="group" aria-label="图纸缩放">
+        <button id="zoomOut" aria-label="缩小" data-icon="minus"></button>
+        <button id="fitPlan" title="恢复全图" aria-label="恢复全图"><span id="zoomValue">100%</span></button>
+        <button id="zoomIn" aria-label="放大" data-icon="plus"></button>
+      </div>
+      <div class="legendBar"><span class="legend"></span>可走通道<span class="legend red"></span>通行受阻<span class="legend column"></span>固定柱</div>
+      <button id="snap" role="switch" aria-checked="true"><i></i>自动贴墙</button>
+    </div>
+  </section>
+  <aside aria-label="通行与家具">
+    <div class="report">
+      <div class="line"><h2>通行检查</h2><span id="verdict" role="status"></span></div>
+      <div class="walkLine"><p class="from">入户门 <i data-icon="right"></i> 阳台</p><button id="walkRoute" data-icon="play">通道试走</button></div>
+      <div class="measure"><div><span class="sub">全程最大净宽</span><div id="clearance"></div></div><div><span class="sub">对比要求</span><div id="margin"></div></div></div>
+      <div class="line threshold"><label for="threshold">最小通道宽度</label><div class="stepUnits"><button id="minusCm" aria-label="通道要求减一厘米" title="减少 1 cm">−</button><output id="thresholdText" for="threshold"></output><button id="plusCm" aria-label="通道要求加一厘米" title="增加 1 cm">+</button></div></div>
+      <input id="threshold" type="range" min="60" max="150" step="1" value="90">
+      <p id="reason"></p>
+      <div id="pinchNames"></div>
+      <button id="findFit" hidden>试算可通行的摆法</button>
+    </div>
+    <section id="editor" aria-label="家具参数"></section>
+    <div id="savedBar" hidden><button id="restore" data-icon="undo" class="outlined">恢复已保存方案</button><button id="json" class="outlined">导出 JSON</button></div>
+  </aside>
+</main>
+<dialog id="roomDialog" class="studioDialog" aria-labelledby="roomTitle">
+ <form id="roomForm" novalidate>
+  <div class="line dialogHead"><div><h2 id="roomTitle">按实测尺寸改图</h2><p>填写室内净尺寸，单位为厘米。应用后可以撤销。</p></div><button type="button" data-icon="close" id="roomClose" aria-label="关闭房间编辑"></button></div>
+  <div class="roomGrid">
+    <div class="roomOverview">
+      <div class="line"><strong id="previewTitle">图纸预览</strong><span id="previewStatus"></span></div>
+      <svg id="roomPreview" role="img" aria-label="修改后的户型预览"></svg>
+      <div id="previewDetails"></div>
+    </div>
+    <div class="roomFields">
+      <h3>房间内框</h3>
+      <div class="twos"><label>左右净宽<input id="roomWidth" type="number" min="240" max="960" inputmode="numeric" required></label><label>上下进深<input id="roomHeight" type="number" min="240" max="960" inputmode="numeric" required></label></div>
+      <p>宽、深均为 240–960，宽深比 0.5–3。</p>
+      <h3>门洞位置</h3>
+      <div class="twos">
+       <label>入户门净宽<input id="entryWidth" type="number" min="60" max="240" inputmode="numeric" required></label><label>门中心距上墙<input id="entryY" aria-label="入户门中心距上墙" type="number" inputmode="numeric" required></label>
+       <label>阳台门净宽<input id="exitWidth" type="number" min="60" max="240" inputmode="numeric" required></label><label>门中心距上墙<input id="exitY" aria-label="阳台门中心距上墙" type="number" inputmode="numeric" required></label>
+      </div>
+      <p>开口 60–240。左侧入户，右侧通往阳台。</p>
+      <label class="tick"><input id="hasColumn" type="checkbox">保留固定柱</label>
+      <div class="twos" id="postFields">
+       <label>柱中心 X<input id="cx" type="number" inputmode="numeric"></label><label>柱中心 Y<input id="cy" type="number" inputmode="numeric"></label>
+       <label>柱宽<input id="cw" type="number" min="15" max="150" inputmode="numeric"></label><label>柱深<input id="cd" type="number" min="15" max="150" inputmode="numeric"></label>
+      </div>
+      <label class="tick"><input id="emptyRoom" type="checkbox">从空房开始，移除图上家具</label>
+    </div>
+  </div>
+  <div class="dialogActions"><p id="roomError" role="alert"></p><button type="button" id="roomCancel" class="outlined">取消</button><button type="submit" id="roomApply" class="primary">应用到当前图纸</button></div>
+ </form>
+</dialog>
+<dialog id="walkDialog" class="studioDialog" aria-labelledby="walkTitle">
+ <div class="line dialogHead"><div><h2 id="walkTitle">沿通道试走</h2><p>圆形代表所需净宽，从入户门沿已核验路线走向阳台。</p></div><button id="walkClose" data-icon="close" aria-label="关闭试走"></button></div>
+ <div class="walkCanvas"><svg id="walkDrawing" role="img" aria-label="路径与通行圆实时位置"></svg></div>
+ <div class="walkControls">
+  <div class="walkStats">
+   <div><span>要求直径</span><strong id="walkTarget"></strong></div><div><span>当前位置可容直径</span><strong id="walkDiameter"></strong></div><div><span>此路线最小直径</span><strong id="walkMinimum"></strong></div><div><span>行进距离</span><strong id="walkNow"></strong> / <span id="walkLength"></span></div>
+  </div>
+  <div class="line walkCaption"><span>沿途可容直径　<i></i> 设定要求</span><span id="walkCoords"></span></div>
+  <svg id="walkChart" preserveAspectRatio="none" viewBox="0 0 800 70" role="img" aria-label="从入户门到阳台沿途各位置的直径变化"></svg>
+  <input type="range" min="0" max="1000" value="0" id="walkProgress" aria-label="试走进度">
+  <div class="line walkEnds"><span>入户门</span><span>阳台</span></div>
+  <div class="walkButtons"><p>仅模拟水平截面，不涉及人体姿态和搬运净高。</p><button class="outlined" id="walkTight">定位最窄处</button><button class="primary" id="walkToggle">开始试走</button></div>
+ </div>
+</dialog>
+<dialog id="dialog" aria-labelledby="dialogTitle"><article><div class="line"><h2 id="dialogTitle"></h2><button aria-label="关闭" data-icon="close" id="close"></button></div><div id="dialogBody"></div></article></dialog>
+<dialog id="comparison" aria-labelledby="compareTitle">
+ <div class="compareHead line"><div><h2 id="compareTitle">方案对比</h2><p id="compareSummary"></p></div><button id="compareClose" aria-label="关闭对比" data-icon="close"></button></div>
+ <div id="pair"></div>
+ <div class="compareFacts"><div><span>全程净宽变化</span><strong id="diffWidth"></strong></div><div id="differences"></div></div>
+ <div class="compareFoot"><label id="refLabel" hidden>对照方案<select id="refPlan"><option value="saved">已保存</option><option value="original">原始图纸</option></select></label><button class="outlined" id="compareExport" data-icon="export">导出对比图</button><button class="primary" id="adoptPlan">使用右侧方案</button></div>
+</dialog>
+<div id="announcer" class="sr" aria-live="polite"></div>
+<script type="application/json" id="plans-data">{
+  "unit": "cm",
+  "coordinates": "origin: top left, x right, y down, angles clockwise, x/y at centre",
+  "plans": [
+    {
+      "id": "rotate",
+      "name": "客厅 · 旋转边柜",
+      "hint": "将边柜旋转 90°，观察通道变化。",
+      "width": 540,
+      "height": 300,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 150,
+          "width": 180
+        },
+        "exit": {
+          "y": 150,
+          "width": 180
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "承重柱",
+          "x": 54,
+          "y": 17,
+          "w": 34,
+          "d": 34,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "橡木边柜",
+          "x": 270,
+          "y": 30,
+          "w": 120,
+          "d": 60,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "B",
+          "name": "坐榻柜",
+          "x": 270,
+          "y": 250,
+          "w": 180,
+          "d": 100,
+          "angle": 0,
+          "style": "bench"
+        },
+        {
+          "id": "C",
+          "name": "圆角边桌",
+          "x": 459,
+          "y": 243,
+          "w": 76,
+          "d": 74,
+          "angle": 0,
+          "style": "table"
+        },
+        {
+          "id": "D",
+          "name": "单人沙发",
+          "x": 82,
+          "y": 248,
+          "w": 92,
+          "d": 96,
+          "angle": 0,
+          "style": "seat"
+        }
+      ]
+    },
+    {
+      "id": "depth",
+      "name": "书房 · 对向双柜",
+      "hint": "将上方书柜进深由 110 cm 调至 90 cm。",
+      "width": 540,
+      "height": 300,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 150,
+          "width": 180
+        },
+        "exit": {
+          "y": 150,
+          "width": 180
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "承重柱",
+          "x": 54,
+          "y": 17,
+          "w": 34,
+          "d": 34,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "北侧书柜",
+          "x": 270,
+          "y": 55,
+          "w": 120,
+          "d": 110,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "B",
+          "name": "南侧书柜",
+          "x": 270,
+          "y": 245,
+          "w": 180,
+          "d": 110,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "C",
+          "name": "工作桌",
+          "x": 449,
+          "y": 42,
+          "w": 108,
+          "d": 84,
+          "angle": 0,
+          "style": "table"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "name": "玄关 · 门洞避让",
+      "hint": "将鞋柜贴到入户门中央，观察入口提示。",
+      "width": 540,
+      "height": 300,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 150,
+          "width": 180
+        },
+        "exit": {
+          "y": 150,
+          "width": 180
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "承重柱",
+          "x": 455,
+          "y": 20,
+          "w": 40,
+          "d": 40,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "玄关鞋柜",
+          "x": 120,
+          "y": 30,
+          "w": 120,
+          "d": 60,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "B",
+          "name": "坐榻柜",
+          "x": 270,
+          "y": 250,
+          "w": 180,
+          "d": 100,
+          "angle": 0,
+          "style": "bench"
+        },
+        {
+          "id": "C",
+          "name": "圆角边桌",
+          "x": 459,
+          "y": 243,
+          "w": 76,
+          "d": 74,
+          "angle": 0,
+          "style": "table"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "餐厅 · 绕柱通行",
+      "hint": "通道需要绕开立柱和餐桌。试着移动餐桌。",
+      "width": 600,
+      "height": 360,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 235,
+          "width": 150
+        },
+        "exit": {
+          "y": 125,
+          "width": 170
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "结构柱",
+          "x": 215,
+          "y": 106,
+          "w": 60,
+          "d": 96,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "长餐桌",
+          "x": 382,
+          "y": 281,
+          "w": 160,
+          "d": 98,
+          "angle": 0,
+          "style": "table"
+        },
+        {
+          "id": "B",
+          "name": "靠墙餐柜",
+          "x": 110,
+          "y": 35,
+          "w": 132,
+          "d": 70,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "C",
+          "name": "储物凳",
+          "x": 490,
+          "y": 30,
+          "w": 108,
+          "d": 60,
+          "angle": 0,
+          "style": "bench"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="geometry.js"></script>
+<script src="drawing.js"></script>
+<script src="room.js"></script>
+<script src="measure.js"></script>
+<script src="axon.js"></script>
+<script src="suggest.js"></script>
+<script src="compare.js"></script>
+<script src="walk.js"></script>
+<script src="takeaway.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

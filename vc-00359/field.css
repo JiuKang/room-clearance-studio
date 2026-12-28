@@ -1,0 +1,151 @@
+/* Site measurements, guided route and handout actions. */
+.roomPick{display:flex;align-items:center;min-width:0;border:1px solid #d4dfdb;border-radius:10px;box-shadow:var(--shadow);padding:2px;background:#fff}
+.roomPick .plans{border:0;box-shadow:none;height:38px;width:181px;min-width:0}
+#editRoom{background:#edf5f1;color:#145d4d;padding:0 11px;gap:5px}
+#editRoom:hover,#walkRoute:not(:disabled):hover{background:#d9ece5}
+.walkLine{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:7px}
+.walkLine .from{margin-top:0}
+#walkRoute{padding:0 11px 0 7px;height:32px;font-weight:600;border-radius:7px;background:#e4f2ec;color:var(--green);font-size:13px;gap:3px}
+#walkRoute .icon{fill:currentColor;width:15px}
+#walkRoute:disabled{background:#eff2f1;color:#55665f;opacity:.64}
+.report .measure{margin-top:15px}
+.studioDialog{width:min(96vw,970px);max-height:95dvh;overflow:auto;overscroll-behavior:contain}
+.dialogHead{padding:20px 25px 16px}
+.dialogHead h2{font-size:20px}.dialogHead p{font-size:13px;color:var(--muted);margin-top:4px}
+.dialogHead button{padding:0 8px;align-self:flex-start}
+.roomGrid{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;padding:0 24px 16px}
+.roomOverview{align-self:stretch;display:flex;flex-direction:column;padding:17px;background:radial-gradient(#d8e2de .75px,transparent 1px) center/16px 16px,#f3f7f5;border:1px solid #d9e4df;border-radius:12px;min-width:0;justify-content:space-between}
+.roomOverview>.line{flex-wrap:wrap}
+#roomPreview{width:100%;height:auto;max-height:405px;overflow:visible;pointer-events:none}
+#previewStatus{font-size:13px;font-weight:600;color:var(--green);background:#e0efe9;padding:4px 9px;border-radius:6px}
+#previewStatus.limited{color:#9a3825;background:#fcebe4}
+#previewDetails{font-size:13px;font-weight:500;color:#506761;text-align:center}
+.roomFields{padding:0 2px}
+.roomFields h3{margin:0 0 7px;font-size:14px}
+.roomFields p{color:#65736d;font-size:12px;margin:6px 0 12px}
+.roomFields label{font-size:12px;color:#496359;font-weight:500}
+.roomFields .twos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 13px}
+.roomFields input[type=number]{display:block;width:100%;margin-top:4px;padding:6px 10px;height:37px;border:1px solid #cad8d2;border-radius:7px;background:#fdfffe;color:var(--fg);font-size:15px;font-weight:530}
+.roomFields .tick{display:flex;align-items:center;gap:8px;margin:11px 0 8px;font-size:14px;font-weight:600;cursor:pointer;color:var(--fg)}
+.tick input{margin:0;width:17px;height:17px;accent-color:var(--green)}
+.dialogActions,.walkButtons{display:flex;gap:10px;align-items:center}
+.dialogActions{padding:15px 24px;position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);justify-content:flex-end}
+#roomError{margin-right:auto;color:#9f3925;font-size:13px;line-height:1.5}
+#walkDialog{width:min(96vw,900px)}
+.walkCanvas{display:flex;align-items:center;justify-content:center;background:#f2f6f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+#walkDrawing{display:block;pointer-events:none;width:96%;height:clamp(245px,44vh,540px)}
+.walkControls{padding:18px 25px 22px}
+.walkStats{display:grid;grid-template-columns:1fr 1.4fr 1.25fr 1.2fr}
+.walkStats>div{min-width:0;padding:0 16px;border-left:1px solid var(--line);font-size:13px;color:var(--muted)}
+.walkStats>div:first-child{padding-left:0;border:0}
+.walkStats>div:last-child{padding-right:0}
+.walkStats>div>span:first-child{display:block;margin-bottom:4px;font-size:13px;color:var(--muted)}
+.walkStats strong{font-size:20px;line-height:1.1;color:var(--fg);font-weight:650;letter-spacing:-.4px}
+#walkDiameter{color:var(--green)}
+.walkCaption,.walkEnds{font-size:12px;color:var(--muted)}
+.walkCaption{margin-top:15px;margin-bottom:7px}
+.walkCaption i{width:18px;vertical-align:middle;border-bottom:2px dashed #b66936}
+#walkChart{height:50px;width:100%;border-radius:5px;background:#f5f8f6}
+#walkProgress{margin:0;display:block;height:24px}
+.walkButtons{margin-top:12px;justify-content:flex-end}
+.walkButtons p{margin-right:auto;font-size:12px;color:var(--muted)}
+#walkToggle{min-width:115px}
+@media(max-width:1300px){
+ .tools .roomPick .plans{width:173px}
+ #editRoom{padding:0 10px}
+ header{gap:11px;padding:0 2%}nav{gap:5px}nav button{padding:0 10px}
+}
+@media(min-width:901px) and (max-width:1170px){
+ #editRoom span{display:none}.tools .roomPick .plans{width:161px}
+ .tools .roomPick .plans select{font-size:13px}
+ #edited{display:none}
+}
+@media(max-width:900px){
+ #editRoom span{display:none}
+ .tools .roomPick .plans{width:165px}
+ .walkStats>div{padding:0 12px}
+ .roomGrid{grid-template-columns:1fr 1fr}
+ .roomOverview{padding:12px}
+ .walkLine{margin-top:5px}
+ #takeSheet{padding:0 10px}
+ #takeSheet span{display:inline}
+}
+@media(max-width:730px){
+ #takeSheet span{display:none}
+ .roomGrid{grid-template-columns:1fr;gap:16px;padding:0 17px 14px}
+ .roomOverview{align-self:start;gap:5px;padding:9px 10px}
+ #roomPreview{height:clamp(122px,23dvh,195px);width:100%}
+ .roomFields input[type=number]{font-size:16px;height:41px}
+ #previewDetails{font-size:12px}
+ .dialogHead{padding:16px 16px 12px}.dialogHead h2{font-size:17px}.dialogHead p{font-size:12px}
+ .dialogActions{padding:11px 16px;gap:7px;flex-wrap:wrap}
+ #roomError:not(:empty){width:100%}
+ .dialogActions button{flex:1}
+ .walkStats>div{padding:0 8px}
+ .walkStats strong{font-size:17px}
+ .walkControls{padding:12px 15px 16px}
+ .walkStats>div>span:first-child{font-size:12px}
+ .walkButtons{flex-wrap:wrap}
+ .walkButtons p{width:100%;order:3;font-size:11px;text-align:center}
+ .walkButtons button{flex:1}
+}
+@media(max-width:620px){
+ .roomPick{grid-column:1;grid-row:1;width:100%;padding:1px}
+ .tools .roomPick .plans{width:auto;flex:1;height:36px}
+ #editRoom{height:35px;padding:0 9px}
+ #editRoom .icon{width:16px}
+ .report{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,1.6fr)}
+ .report .measure{margin:0}
+ .report #reason{grid-row:3}
+ .report #pinchNames{grid-column:1/-1;grid-row:4;align-self:center;padding-right:98px;min-height:30px;display:flex;align-items:center}
+ .walkLine{grid-row:4;grid-column:1/-1;justify-self:end;margin:0;z-index:1}
+ .walkLine .from{display:none}
+ #walkRoute{height:32px}
+ .report.bad #pinchNames{padding-right:0}
+ .report.bad .walkLine{display:none}
+ #findFit{margin-top:0;grid-row:5}
+ #takeSheet{background:none;border:0;padding:0 6px}
+ header nav{gap:1px}
+ header nav button{padding:0 7px}
+ #walkDrawing{height:auto;max-height:41vh;width:98%}
+ .walkCanvas{padding:10px 0}
+ .walkStats{grid-template-columns:1fr 1fr;gap:10px 0}
+ .walkStats>div:nth-child(odd){padding-left:0;border:0}
+ .walkStats>div>span:first-child{margin-bottom:2px}
+ .walkStats>div:nth-child(even){padding-left:14px}
+ #walkChart{height:45px}
+ .walkCaption{font-size:11px;flex-wrap:wrap}
+}
+@media(max-width:405px){
+ .tools .roomPick .plans i:first-child{display:none}
+ .tools .roomPick .plans select{padding-left:8px;padding-right:19px}
+ .tools .roomPick .plans i:last-child{right:4px}
+ #editRoom{padding:0 7px}
+ header{padding:0 8px;gap:5px}
+ .brand{font-size:16px;gap:5px}.brand svg{width:26px}
+ header nav button,#openPlan,#takeSheet{padding:0 5px}
+ #save{padding:0 8px}
+}
+@media(max-width:355px){
+ .tools .cluster:not(.displayOpts):not(.drawingOpts) button{width:34px}
+ .tools .drawingOpts{min-width:106px}
+ #save{font-size:12px;padding:0 6px}
+ .brand{font-size:15px}
+ #walkRoute{font-size:12px}
+ .tools .roomPick .plans select{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.studioDialog *{transition:none!important}}
+.stepUnits{display:inline-flex;align-items:center;gap:4px}
+.stepUnits output{display:inline-block;text-align:center;min-width:57px;color:var(--green);font-weight:650}
+.stepUnits button{padding:0;width:28px;height:28px;border:1px solid #d4dfd9;border-radius:7px;font-size:17px;line-height:1;background:#f7faf9}
+@media(max-width:900px){#studio.tall .paper{height:min(100vw,610px)}}
+@media(max-width:620px){
+ .report .threshold{grid-column:1/-1;display:flex;justify-content:space-between;grid-row:2}
+ .report #threshold{grid-row:3;grid-column:1/-1;margin:0;height:23px}
+ .report #reason{grid-row:4}
+ .report #pinchNames,.report .walkLine{grid-row:5}
+ .report #findFit{grid-row:6}
+ .report{row-gap:3px;padding-top:11px;padding-bottom:11px}
+ .stepUnits button{width:32px;height:30px}
+ #studio.tall .paper{height:min(118vw,530px)}
+}
