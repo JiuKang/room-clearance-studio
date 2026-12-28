@@ -1,0 +1,3305 @@
+{
+  "time": "2026-12-28T11:36:06.896Z",
+  "engine": "Chrome headless",
+  "units": "cm",
+  "isolation": "file URL, fresh offline contexts, service workers blocked",
+  "files": {
+    "app.js": "8a49ac875f58ed1802798b6e7f178816cf6a8aaa9b275bc0cf1d64125889d06b",
+    "axon.js": "2a278d926434a7c4309d0a47ec76595fa5fb6176e0a4330c638c8d789ef64366",
+    "compare.js": "2e4b2af5bde64c795ea16a8478eef36a1dfbc3265c6d18a94c508438deb1ffc2",
+    "drawing.js": "33d0657e4778fbe863335f63a2f5917258f30129e9e8ecfd43757a1271be4191",
+    "field.css": "ad49e921ae01e9ade144c48d10483769492911d63e6687269d23cc95f524db5f",
+    "geometry.js": "260614098a1eaa6eac05c432b8e0c3ef085b5a5af4b65be4211d681c5d3f1eec",
+    "index.html": "df067074f0ef191161af9c8b0461a7f0abfb754a0429157481f9da5877d0ada1",
+    "measure.js": "15c9260ed322faf44246b656b705191e12410799a0749dd7ea22518df5754479",
+    "room.js": "45f16b23937bbd988fc828110368b15b3f819bee2d58d67a3848931777fcbe95",
+    "style.css": "4814f504e93e5005e866685234f79497c998240b695cf31329a650e413332558",
+    "suggest.js": "3f909a7b87dcf8c24b780afaf115e56a51054e5d4e0c5b188d4cce4566964008",
+    "takeaway.js": "4acc9452bdb51e4486146297e96b9d1b95349c1eadff8a3433d1d736124332aa",
+    "walk.js": "5fc53bbdfa7bb43054f4e6771c6d23761911e6949572b44bfe2d91ccbdf1135f",
+    "inputs/plans.json": "f3793d771e7f6d71a1b79d4e7a369b6dcd663933706081d00556c8c9d4caac4a"
+  },
+  "runs": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "touchEmulation": false,
+      "states": [
+        {
+          "code": "F01",
+          "expected": "初次加载客厅，净宽 140 cm",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F02",
+          "expected": "核对单展示户型、家具和实际净宽",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "takeaway",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "sheet": {
+              "text": "带看交付单预览下载 HTML打印 / 存为 PDF× 栖尺带看交付单方案快照 2026.12.28 19:36 北京时间客厅 · 旋转边柜可通行 全程最大净宽140 cm通行要求90 cm通行余量+50 cm 瓶颈位置A 橡木边柜 与 B 坐榻柜 摆放平面图540 × 300 cm · 入户门至阳台 入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m² 立体示意高度仅供参考 A 橡木边柜，宽120厘米，深60厘米D 单人沙发，宽92厘米，深96厘米B 坐榻柜，宽180厘米，深100厘米C 圆角边桌，宽76厘米，深74厘米入户门阳台1.40 mCBDA开口与柱位以图纸左上角为原点入户门 · 左墙开口 180 cm沿",
+              "graphics": 2
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F03",
+          "expected": "导出 HTML 离线独立载入，内容完整、无横向滚动和外部依赖",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "takeaway",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "sheet": {
+              "text": "带看交付单预览下载 HTML打印 / 存为 PDF× 栖尺带看交付单方案快照 2026.12.28 19:36 北京时间客厅 · 旋转边柜可通行 全程最大净宽140 cm通行要求90 cm通行余量+50 cm 瓶颈位置A 橡木边柜 与 B 坐榻柜 摆放平面图540 × 300 cm · 入户门至阳台 入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m² 立体示意高度仅供参考 A 橡木边柜，宽120厘米，深60厘米D 单人沙发，宽92厘米，深96厘米B 坐榻柜，宽180厘米，深100厘米C 圆角边桌，宽76厘米，深74厘米入户门阳台1.40 mCBDA开口与柱位以图纸左上角为原点入户门 · 左墙开口 180 cm沿",
+              "graphics": 2
+            }
+          },
+          "image": {
+            "file": "desktop-sheet.png",
+            "sha256": "4fc06cf88991e686c2f1951b0aefb467fb140bc99227e02f00fcdea342f3dde4"
+          },
+          "ok": true
+        },
+        {
+          "code": "F04",
+          "expected": "点击打印后浏览器触发 beforeprint 事件",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "takeaway",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "sheet": {
+              "text": "带看交付单预览下载 HTML打印 / 存为 PDF×",
+              "graphics": 0
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F05",
+          "expected": "绕柱轨迹起点位于入口，通行圆直径 90 cm",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 0,
+              "coords": "(0, 208.3) cm",
+              "button": "开始试走",
+              "diameter": 96.61,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 0,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 0,
+              "y": 208.30372656431385,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 96.6074531286277,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F06",
+          "expected": "播放推进、暂停稳定且位置可见",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 30,
+              "coords": "(18.44, 208.09) cm",
+              "button": "继续",
+              "diameter": 103,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 0.18,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 18.437352756560827,
+              "y": 208.08750262588788,
+              "r": 45,
+              "visible": true
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F07",
+          "expected": "拖到 50% 处，圆心按折线累计长度移动",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 500,
+              "coords": "(298.07, 183.28) cm",
+              "button": "继续",
+              "diameter": 97.76,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 3.03,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 298.0662970271765,
+              "y": 183.278591387516,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 97.75990336048886,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F07b",
+          "expected": "进度 65% 已绕过柱角，显示该处实际余量",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 650,
+              "coords": "(388.64, 176.61) cm",
+              "button": "继续",
+              "diameter": 110.78,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 3.94,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 388.63934773714504,
+              "y": 176.61180139957486,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 110.77639720085028,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "image": {
+            "file": "desktop-walk.png",
+            "sha256": "6df0637394e433f1aa19cb8729bf7ce04e1d12867e2e5e494c6ec4a051425844"
+          },
+          "ok": true
+        },
+        {
+          "code": "F08",
+          "expected": "跳转到路线窄处，显示当前坐标",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 456,
+              "coords": "(273.5, 193) cm",
+              "button": "继续",
+              "diameter": 96.61,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 2.76,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 273.5,
+              "y": 193,
+              "r": 45,
+              "visible": true
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F09",
+          "expected": "进度终点到达阳台，坐标随进度改变",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 1000,
+              "coords": "(600, 161.7) cm",
+              "button": "重新试走",
+              "diameter": 96.61,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 6.05,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 600,
+              "y": 161.69627343568615,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 96.6074531286277,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F10",
+          "expected": "关闭后保留餐厅原布局",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F11",
+          "expected": "原图回填 540 × 300、门宽 180、结构柱",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 540,
+              "roomHeight": 300,
+              "entryY": 150,
+              "entryWidth": 180,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": ""
+          },
+          "image": {
+            "file": "desktop-room.png",
+            "sha256": "441b3b85723b8ac148c5da4557c5e701b33c68ccf31fb54ee289f2648af2fd7a"
+          },
+          "ok": true
+        },
+        {
+          "code": "F12",
+          "expected": "取消修改不改变图纸",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F13a",
+          "expected": "拒绝小于下限的房间宽度",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 239,
+              "roomHeight": 300,
+              "entryY": 150,
+              "entryWidth": 180,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "房间宽度须为 240–960 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F13",
+          "expected": "拒绝长宽比 4 的图纸",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 960,
+              "roomHeight": 240,
+              "entryY": 150,
+              "entryWidth": 180,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F14a",
+          "expected": "拒绝小于下限的门洞宽度",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 150,
+              "entryWidth": 59,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "入户门宽度须为 60–240 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F14",
+          "expected": "拒绝越出房间的门洞",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 20,
+              "entryWidth": 85,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "入户门中心距上边线的距离须为 43–317 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F15",
+          "expected": "拒绝越出右墙的柱体",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 180,
+              "entryWidth": 85,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 590,
+              "cy": 180,
+              "cw": 40,
+              "cd": 40
+            },
+            "column": true,
+            "empty": false,
+            "error": "柱中心 X须为 20–580 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F16",
+          "expected": "600 × 360 空房，入口 85 cm 受阻，行走禁用",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F17",
+          "expected": "再次打开保留两端门洞，原柱体已经移除",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 180,
+              "entryWidth": 85,
+              "exitY": 180,
+              "exitWidth": 180,
+              "cx": 40,
+              "cy": 40,
+              "cw": 40,
+              "cd": 40
+            },
+            "column": false,
+            "empty": false,
+            "error": ""
+          },
+          "ok": true
+        },
+        {
+          "code": "F18",
+          "expected": "将入口改为 120 cm 后通行，启用行走",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F19",
+          "expected": "撤销一次恢复 85 cm 入口且图纸比例不变",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F20",
+          "expected": "重做恢复 120 cm 入口",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F21",
+          "expected": "JSON 原始字段与计算结果符合可通行空房",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F22",
+          "expected": "600 与 640 cm 两种宽度的图纸按同尺对照，净宽 120 与 85 cm",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.40 × 3.60 m",
+            "viewBox": "-58 -49 756 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": "comparison",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "cards": [
+              {
+                "width": 120,
+                "viewBox": "-58 -49 756 462",
+                "scale": 0.6269615800865801
+              },
+              {
+                "width": 85,
+                "viewBox": "-58 -49 756 462",
+                "scale": 0.6269615800865801
+              }
+            ],
+            "delta": "−35 cm"
+          },
+          "ok": true
+        },
+        {
+          "code": "F23",
+          "expected": "恢复后重新得到 120 cm 通行结果",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F24",
+          "expected": "导入确认前仍为原客厅",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "dialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F25",
+          "expected": "重新打开并确认后恢复 600 × 360 空房",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F26",
+          "expected": "导入后重新读取 120 cm 入口与两端中心，柱体保持移除",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 180,
+              "entryWidth": 120,
+              "exitY": 180,
+              "exitWidth": 180,
+              "cx": 40,
+              "cy": 40,
+              "cw": 40,
+              "cd": 40
+            },
+            "column": false,
+            "empty": false,
+            "error": ""
+          },
+          "ok": true
+        },
+        {
+          "code": "F27",
+          "expected": "切换至餐厅后再切回，保留现场数据",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F28",
+          "expected": "正方形房间可应用，净宽仍由门洞限制",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 4.00 × 4.00 m",
+            "viewBox": "-58 -49 516 502",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F29",
+          "expected": "纵向 300 × 600，错位门洞，要求 90 仍可通行",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F30",
+          "expected": "通道要求单步增加至 91，净宽保持",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [],
+            "cm": 120,
+            "threshold": 91,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F31",
+          "expected": "单步减少恢复 90 厘米",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F32-seat",
+          "expected": "可添加并选中单人椅",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [
+              [
+                "A",
+                41,
+                43,
+                0
+              ]
+            ],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F32-bench",
+          "expected": "可添加并选中换鞋凳",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [
+              [
+                "A",
+                52.5,
+                21,
+                0
+              ]
+            ],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "downloads": [
+        {
+          "name": "栖尺 · 客厅 · 旋转边柜 · 带看交付单.html",
+          "length": 111468,
+          "sha256": "8ed12f140bfe24decc0a488bc85189bf1ccd0107fe2b079a7467c7ad6dac9ec7",
+          "document": {
+            "title": "栖尺 · 客厅 · 旋转边柜 · 带看交付单",
+            "text": "栖尺 带看交付单 方案快照 2026.12.28 19:36 北京时间 客厅 · 旋转边柜 可通行 全程最大净宽 140 cm 通行要求 90 cm 通行余量 +50 cm 瓶颈位置 A 橡木边柜 与 B 坐榻柜 摆放平面图 540 × 300 cm · 入户门至阳台 入户门 阳台 5.40 m 3.00 m A B C D 1.40 m 0 0.5 1 m 净面积 16.08 m² 立体示意 高度仅供参考 入户门 阳台 1.40 m C B D A 开口与柱位 以图纸左上角为原点 入户门 · 左墙 开口 180 cm 沿墙距上端 60 至 240 cm 阳台门 · 右墙 开口 180 cm 沿墙距上端 60 至 240 cm 承重柱 34 × 34 cm 中心坐标（54，17）cm 家具清单 · 4 件 尺寸与坐标单位为厘米 编号与名称 宽 × 深 中心 x，y 顺时针 A橡木边柜 120 × 60 270，30 0° B坐榻柜 180 × 100 270，250 0° C圆角边桌 76 × 74 459，243 0° D单人沙发 92 × 96 82，248 0° 坐标从左上角起算，向右为 x 正向，向下为 y 正向。宽、深为家具原始尺寸，角度从水平位置起算。 现场复尺请复核门套、踢脚线与家具外凸尺寸，另量门扇开启、搬运转弯和净高。图示仅核对平面净宽。 1 / 1",
+            "furnitureNames": [
+              "A橡木边柜",
+              "B坐榻柜",
+              "C圆角边桌",
+              "D单人沙发"
+            ],
+            "links": 0,
+            "externalCSS": false,
+            "graphics": [
+              {
+                "box": "-58 -49 656 402",
+                "width": 734,
+                "height": 310
+              },
+              {
+                "box": "-293.86 -115.5 795.566 586.76",
+                "width": 390,
+                "height": 220
+              }
+            ],
+            "duplicateIds": 0,
+            "online": false,
+            "overflow": 0,
+            "image": {
+              "file": "desktop-sheet.png",
+              "sha256": "4fc06cf88991e686c2f1951b0aefb467fb140bc99227e02f00fcdea342f3dde4"
+            },
+            "printPDF": {
+              "pages": 1,
+              "bytes": 1865125,
+              "mediaBox": "0 0 594.95996 841.91998"
+            }
+          }
+        },
+        {
+          "name": "栖尺-rotate.json",
+          "length": 625,
+          "sha256": "11efe3e1490f29ad00f388f605122656cb295e946369d3efedf182d417c27b33",
+          "layout": {
+            "width": 600,
+            "height": 360,
+            "doors": {
+              "entry": {
+                "y": 180,
+                "width": 120
+              },
+              "exit": {
+                "y": 180,
+                "width": 180
+              }
+            },
+            "count": 0,
+            "columns": 0,
+            "threshold": 90,
+            "cm": 120,
+            "pass": true
+          }
+        }
+      ],
+      "beforeprint": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "F01",
+          "expected": "初次加载客厅，净宽 140 cm",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F02",
+          "expected": "核对单展示户型、家具和实际净宽",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "takeaway",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "sheet": {
+              "text": "带看交付单预览下载 HTML打印 / 存为 PDF× 栖尺带看交付单方案快照 2026.12.28 19:36 北京时间客厅 · 旋转边柜可通行 全程最大净宽140 cm通行要求90 cm通行余量+50 cm 瓶颈位置A 橡木边柜 与 B 坐榻柜 摆放平面图540 × 300 cm · 入户门至阳台 入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m² 立体示意高度仅供参考 A 橡木边柜，宽120厘米，深60厘米D 单人沙发，宽92厘米，深96厘米B 坐榻柜，宽180厘米，深100厘米C 圆角边桌，宽76厘米，深74厘米入户门阳台1.40 mCBDA开口与柱位以图纸左上角为原点入户门 · 左墙开口 180 cm沿",
+              "graphics": 2
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F03",
+          "expected": "导出 HTML 离线独立载入，内容完整、无横向滚动和外部依赖",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "takeaway",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "sheet": {
+              "text": "带看交付单预览下载 HTML打印 / 存为 PDF× 栖尺带看交付单方案快照 2026.12.28 19:36 北京时间客厅 · 旋转边柜可通行 全程最大净宽140 cm通行要求90 cm通行余量+50 cm 瓶颈位置A 橡木边柜 与 B 坐榻柜 摆放平面图540 × 300 cm · 入户门至阳台 入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m² 立体示意高度仅供参考 A 橡木边柜，宽120厘米，深60厘米D 单人沙发，宽92厘米，深96厘米B 坐榻柜，宽180厘米，深100厘米C 圆角边桌，宽76厘米，深74厘米入户门阳台1.40 mCBDA开口与柱位以图纸左上角为原点入户门 · 左墙开口 180 cm沿",
+              "graphics": 2
+            }
+          },
+          "image": {
+            "file": "touch-sheet.png",
+            "sha256": "82adf3b52cec764fd7d98a998bf77b5fcde1ea4d6ee67b09f921dc961c9eb781"
+          },
+          "ok": true
+        },
+        {
+          "code": "F05",
+          "expected": "绕柱轨迹起点位于入口，通行圆直径 90 cm",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 0,
+              "coords": "(0, 208.3) cm",
+              "button": "开始试走",
+              "diameter": 96.61,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 0,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 0,
+              "y": 208.30372656431385,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 96.6074531286277,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F06",
+          "expected": "播放推进、暂停稳定且位置可见",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 35,
+              "coords": "(21.11, 208.02) cm",
+              "button": "继续",
+              "diameter": 104.91,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 0.21,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 21.108551851614646,
+              "y": 208.02208550519268,
+              "r": 45,
+              "visible": true
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F07",
+          "expected": "拖到 50% 处，圆心按折线累计长度移动",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 500,
+              "coords": "(298.07, 183.28) cm",
+              "button": "继续",
+              "diameter": 97.76,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 3.03,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 298.0662970271765,
+              "y": 183.278591387516,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 97.75990336048886,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F07b",
+          "expected": "进度 65% 已绕过柱角，显示该处实际余量",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 650,
+              "coords": "(388.64, 176.61) cm",
+              "button": "继续",
+              "diameter": 110.78,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 3.94,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 388.63934773714504,
+              "y": 176.61180139957486,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 110.77639720085028,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "image": {
+            "file": "touch-walk.png",
+            "sha256": "ff1e8856a1371bc2e6f44f1e4e04c7d09ae90d02d930ab4ddcb840ea6dec2679"
+          },
+          "ok": true
+        },
+        {
+          "code": "F08",
+          "expected": "跳转到路线窄处，显示当前坐标",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 456,
+              "coords": "(273.5, 193) cm",
+              "button": "继续",
+              "diameter": 96.61,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 2.76,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 273.5,
+              "y": 193,
+              "r": 45,
+              "visible": true
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F09",
+          "expected": "进度终点到达阳台，坐标随进度改变",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "walkDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "walk": {
+              "progress": 1000,
+              "coords": "(600, 161.7) cm",
+              "button": "重新试走",
+              "diameter": 96.61,
+              "minimum": 96.61,
+              "displayedLengthM": 6.05,
+              "displayedDistanceM": 6.05,
+              "line": [
+                {
+                  "x": 0,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 9.608208604167361,
+                  "y": 208.30372656431385
+                },
+                {
+                  "x": 254.60820860416734,
+                  "y": 202.30372656431385
+                },
+                {
+                  "x": 268.8294459766664,
+                  "y": 196.41309717089763
+                },
+                {
+                  "x": 278.1705540233336,
+                  "y": 189.5869028291024
+                },
+                {
+                  "x": 292.3917913958326,
+                  "y": 183.69627343568615
+                },
+                {
+                  "x": 591.2773298968999,
+                  "y": 161.69627343568615
+                },
+                {
+                  "x": 600,
+                  "y": 161.69627343568615
+                }
+              ],
+              "x": 600,
+              "y": 161.69627343568615,
+              "r": 45,
+              "visible": true,
+              "maxVertexError": 2.842170943040401e-14,
+              "independentLength": 605.4538647862572,
+              "independentDiameter": 96.6074531286277,
+              "independentMinimum": 96.60745312862767
+            }
+          },
+          "ok": true
+        },
+        {
+          "code": "F10",
+          "expected": "关闭后保留餐厅原布局",
+          "actual": {
+            "scene": "turn",
+            "size": "6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "cm": 96.61,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F11",
+          "expected": "原图回填 540 × 300、门宽 180、结构柱",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 540,
+              "roomHeight": 300,
+              "entryY": 150,
+              "entryWidth": 180,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": ""
+          },
+          "image": {
+            "file": "touch-room.png",
+            "sha256": "cee6db9b1e8f1db42157a98fd114244eac8fa62228879b56c5695bb4d95766e6"
+          },
+          "ok": true
+        },
+        {
+          "code": "F12",
+          "expected": "取消修改不改变图纸",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F13a",
+          "expected": "拒绝小于下限的房间宽度",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 239,
+              "roomHeight": 300,
+              "entryY": 150,
+              "entryWidth": 180,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "房间宽度须为 240–960 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F13",
+          "expected": "拒绝长宽比 4 的图纸",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 960,
+              "roomHeight": 240,
+              "entryY": 150,
+              "entryWidth": 180,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F14a",
+          "expected": "拒绝小于下限的门洞宽度",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 150,
+              "entryWidth": 59,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "入户门宽度须为 60–240 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F14",
+          "expected": "拒绝越出房间的门洞",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 20,
+              "entryWidth": 85,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 54,
+              "cy": 17,
+              "cw": 34,
+              "cd": 34
+            },
+            "column": true,
+            "empty": false,
+            "error": "入户门中心距上边线的距离须为 43–317 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F15",
+          "expected": "拒绝越出右墙的柱体",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 180,
+              "entryWidth": 85,
+              "exitY": 150,
+              "exitWidth": 180,
+              "cx": 590,
+              "cy": 180,
+              "cw": 40,
+              "cd": 40
+            },
+            "column": true,
+            "empty": false,
+            "error": "柱中心 X须为 20–580 厘米的整数。"
+          },
+          "ok": true
+        },
+        {
+          "code": "F16",
+          "expected": "600 × 360 空房，入口 85 cm 受阻，行走禁用",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F17",
+          "expected": "再次打开保留两端门洞，原柱体已经移除",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 180,
+              "entryWidth": 85,
+              "exitY": 180,
+              "exitWidth": 180,
+              "cx": 40,
+              "cy": 40,
+              "cw": 40,
+              "cd": 40
+            },
+            "column": false,
+            "empty": false,
+            "error": ""
+          },
+          "ok": true
+        },
+        {
+          "code": "F18",
+          "expected": "将入口改为 120 cm 后通行，启用行走",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F19",
+          "expected": "撤销一次恢复 85 cm 入口且图纸比例不变",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F20",
+          "expected": "重做恢复 120 cm 入口",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F21",
+          "expected": "JSON 原始字段与计算结果符合可通行空房",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F22",
+          "expected": "600 与 640 cm 两种宽度的图纸按同尺对照，净宽 120 与 85 cm",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.40 × 3.60 m",
+            "viewBox": "-58 -49 756 462",
+            "items": [],
+            "cm": 85,
+            "threshold": 90,
+            "verdict": "入口受阻",
+            "walkEnabled": false,
+            "dialog": "comparison",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "cards": [
+              {
+                "width": 120,
+                "viewBox": "-58 -49 756 462",
+                "scale": 0.4073998917748918
+              },
+              {
+                "width": 85,
+                "viewBox": "-58 -49 756 462",
+                "scale": 0.4073998917748918
+              }
+            ],
+            "delta": "−35 cm"
+          },
+          "ok": true
+        },
+        {
+          "code": "F23",
+          "expected": "恢复后重新得到 120 cm 通行结果",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F24",
+          "expected": "导入确认前仍为原客厅",
+          "actual": {
+            "scene": "rotate",
+            "size": "5.40 × 3.00 m",
+            "viewBox": "-58 -49 656 402",
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "cm": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "dialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F25",
+          "expected": "重新打开并确认后恢复 600 × 360 空房",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F26",
+          "expected": "导入后重新读取 120 cm 入口与两端中心，柱体保持移除",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": "roomDialog",
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0,
+            "fields": {
+              "roomWidth": 600,
+              "roomHeight": 360,
+              "entryY": 180,
+              "entryWidth": 120,
+              "exitY": 180,
+              "exitWidth": 180,
+              "cx": 40,
+              "cy": 40,
+              "cw": 40,
+              "cd": 40
+            },
+            "column": false,
+            "empty": false,
+            "error": ""
+          },
+          "ok": true
+        },
+        {
+          "code": "F27",
+          "expected": "切换至餐厅后再切回，保留现场数据",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 6.00 × 3.60 m",
+            "viewBox": "-58 -49 716 462",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F28",
+          "expected": "正方形房间可应用，净宽仍由门洞限制",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 4.00 × 4.00 m",
+            "viewBox": "-58 -49 516 502",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F29",
+          "expected": "纵向 300 × 600，错位门洞，要求 90 仍可通行",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F30",
+          "expected": "通道要求单步增加至 91，净宽保持",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [],
+            "cm": 120,
+            "threshold": 91,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F31",
+          "expected": "单步减少恢复 90 厘米",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F32-seat",
+          "expected": "可添加并选中单人椅",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [
+              [
+                "A",
+                41,
+                43,
+                0
+              ]
+            ],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        },
+        {
+          "code": "F32-bench",
+          "expected": "可添加并选中换鞋凳",
+          "actual": {
+            "scene": "rotate",
+            "size": "自定义 · 3.00 × 6.00 m",
+            "viewBox": "-58 -49 416 702",
+            "items": [
+              [
+                "A",
+                52.5,
+                21,
+                0
+              ]
+            ],
+            "cm": 120,
+            "threshold": 90,
+            "verdict": "可通行",
+            "walkEnabled": true,
+            "dialog": null,
+            "online": false,
+            "overflow": 0,
+            "dialogOverflow": 0
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "downloads": [
+        {
+          "name": "栖尺 · 客厅 · 旋转边柜 · 带看交付单.html",
+          "length": 111468,
+          "sha256": "8ed12f140bfe24decc0a488bc85189bf1ccd0107fe2b079a7467c7ad6dac9ec7",
+          "document": {
+            "title": "栖尺 · 客厅 · 旋转边柜 · 带看交付单",
+            "text": "栖尺 带看交付单 方案快照 2026.12.28 19:36 北京时间 客厅 · 旋转边柜 可通行 全程最大净宽 140 cm 通行要求 90 cm 通行余量 +50 cm 瓶颈位置A 橡木边柜 与 B 坐榻柜 摆放平面图 540 × 300 cm · 入户门至阳台 入户门 阳台 5.40 m 3.00 m A B C D 1.40 m 0 0.5 1 m 净面积 16.08 m² 立体示意 高度仅供参考 入户门 阳台 1.40 m C B D A 开口与柱位 以图纸左上角为原点 入户门 · 左墙 开口 180 cm 沿墙距上端 60 至 240 cm 阳台门 · 右墙 开口 180 cm 沿墙距上端 60 至 240 cm 承重柱 34 × 34 cm 中心坐标（54，17）cm 家具清单 · 4 件 尺寸与坐标单位为厘米 编号与名称 宽 × 深 中心 x，y 顺时针 A橡木边柜 120 × 60 270，30 0° B坐榻柜 180 × 100 270，250 0° C圆角边桌 76 × 74 459，243 0° D单人沙发 92 × 96 82，248 0° 坐标从左上角起算，向右为 x 正向，向下为 y 正向。宽、深为家具原始尺寸，角度从水平位置起算。 现场复尺请复核门套、踢脚线与家具外凸尺寸，另量门扇开启、搬运转弯和净高。图示仅核对平面净宽。 1 / 1",
+            "furnitureNames": [
+              "A橡木边柜",
+              "B坐榻柜",
+              "C圆角边桌",
+              "D单人沙发"
+            ],
+            "links": 0,
+            "externalCSS": false,
+            "graphics": [
+              {
+                "box": "-58 -49 656 402",
+                "width": 354,
+                "height": 217
+              },
+              {
+                "box": "-293.86 -115.5 795.566 586.76",
+                "width": 370,
+                "height": 273
+              }
+            ],
+            "duplicateIds": 0,
+            "online": false,
+            "overflow": 0,
+            "image": {
+              "file": "touch-sheet.png",
+              "sha256": "82adf3b52cec764fd7d98a998bf77b5fcde1ea4d6ee67b09f921dc961c9eb781"
+            }
+          }
+        },
+        {
+          "name": "栖尺-rotate.json",
+          "length": 625,
+          "sha256": "11efe3e1490f29ad00f388f605122656cb295e946369d3efedf182d417c27b33",
+          "layout": {
+            "width": 600,
+            "height": 360,
+            "doors": {
+              "entry": {
+                "y": 180,
+                "width": 120
+              },
+              "exit": {
+                "y": 180,
+                "width": 180
+              }
+            },
+            "count": 0,
+            "columns": 0,
+            "threshold": 90,
+            "cm": 120,
+            "pass": true
+          }
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "chrome": "159.0.8154.113",
+  "passed": true
+}

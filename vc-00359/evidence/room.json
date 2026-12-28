@@ -1,0 +1,5664 @@
+{
+  "unit": "cm",
+  "tolerance": 0.000001,
+  "sha256": {
+    "room.js": "45f16b23937bbd988fc828110368b15b3f819bee2d58d67a3848931777fcbe95",
+    "measure.js": "15c9260ed322faf44246b656b705191e12410799a0749dd7ea22518df5754479",
+    "geometry.js": "260614098a1eaa6eac05c432b8e0c3ef085b5a5af4b65be4211d681c5d3f1eec",
+    "inputs/plans.json": "f3793d771e7f6d71a1b79d4e7a369b6dcd663933706081d00556c8c9d4caac4a"
+  },
+  "cases": [
+    {
+      "group": "原图",
+      "label": "rotate 原值重建与新旧回读",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "actual": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "ok": true
+    },
+    {
+      "group": "原图",
+      "label": "depth 原值重建与新旧回读",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "actual": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "ok": true
+    },
+    {
+      "group": "原图",
+      "label": "door 原值重建与新旧回读",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 455,
+        "cy": 20,
+        "cw": 40,
+        "cd": 40
+      },
+      "expected": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "actual": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "ok": true
+    },
+    {
+      "group": "原图",
+      "label": "turn 原值重建与新旧回读",
+      "input": {
+        "width": 600,
+        "height": 360,
+        "entryY": 235,
+        "entryWidth": 150,
+        "exitY": 125,
+        "exitWidth": 170,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 215,
+        "cy": 106,
+        "cw": 60,
+        "cd": 96
+      },
+      "expected": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "actual": {
+        "unchanged": true,
+        "independent": true,
+        "custom": false,
+        "legacy": true,
+        "versioned": true
+      },
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "调整家具",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 271,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": false,
+      "actual": false,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "清空家具",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": []
+      },
+      "expected": false,
+      "actual": false,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "通道要求",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 91,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": false,
+      "actual": false,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "房间宽度",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 541,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "房间进深",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 301,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "入户门位置",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 151,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "阳台门宽度",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 181
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "柱体移动",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 55,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "柱宽变化",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 35,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "变更识别",
+      "label": "移除固定柱",
+      "input": {
+        "id": "rotate",
+        "name": "客厅 · 旋转边柜",
+        "hint": "将边柜旋转 90°，观察通道变化。",
+        "width": 540,
+        "height": 300,
+        "threshold": 90,
+        "doors": {
+          "entry": {
+            "y": 150,
+            "width": 180
+          },
+          "exit": {
+            "y": 150,
+            "width": 180
+          }
+        },
+        "columns": [],
+        "items": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 270,
+            "y": 30,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "坐榻柜",
+            "x": 270,
+            "y": 250,
+            "w": 180,
+            "d": 100,
+            "angle": 0,
+            "style": "bench"
+          },
+          {
+            "id": "C",
+            "name": "圆角边桌",
+            "x": 459,
+            "y": 243,
+            "w": 76,
+            "d": 74,
+            "angle": 0,
+            "style": "table"
+          },
+          {
+            "id": "D",
+            "name": "单人沙发",
+            "x": 82,
+            "y": 248,
+            "w": 92,
+            "d": 96,
+            "angle": 0,
+            "style": "seat"
+          }
+        ]
+      },
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "最小正方形、两门与墙同高",
+      "input": {
+        "width": 240,
+        "height": 240,
+        "entryY": 120,
+        "entryWidth": 240,
+        "exitY": 120,
+        "exitWidth": 240,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          240,
+          240,
+          120,
+          240,
+          120,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          240,
+          240,
+          120,
+          240,
+          120,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "最大正方形、错位门洞",
+      "input": {
+        "width": 960,
+        "height": 960,
+        "entryY": 310,
+        "entryWidth": 170,
+        "exitY": 760,
+        "exitWidth": 120,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          960,
+          960,
+          310,
+          170,
+          760,
+          120
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 120,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          960,
+          960,
+          310,
+          170,
+          760,
+          120
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 120,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "正方形居中门洞",
+      "input": {
+        "width": 420,
+        "height": 420,
+        "entryY": 210,
+        "entryWidth": 120,
+        "exitY": 210,
+        "exitWidth": 180,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          420,
+          420,
+          210,
+          120,
+          210,
+          180
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 120,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          420,
+          420,
+          210,
+          120,
+          210,
+          180
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 120,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "纵向房间、左右门错开",
+      "input": {
+        "width": 360,
+        "height": 600,
+        "entryY": 85,
+        "entryWidth": 130,
+        "exitY": 510,
+        "exitWidth": 160,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          360,
+          600,
+          85,
+          130,
+          510,
+          160
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 130,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          360,
+          600,
+          85,
+          130,
+          510,
+          160
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 130,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "宽深比 0.5、错位等宽门洞",
+      "input": {
+        "width": 240,
+        "height": 480,
+        "entryY": 45,
+        "entryWidth": 90,
+        "exitY": 435,
+        "exitWidth": 90,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          240,
+          480,
+          45,
+          90,
+          435,
+          90
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 90,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          240,
+          480,
+          45,
+          90,
+          435,
+          90
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 90,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "宽深比 0.5、最大进深",
+      "input": {
+        "width": 480,
+        "height": 960,
+        "entryY": 120,
+        "entryWidth": 240,
+        "exitY": 840,
+        "exitWidth": 240,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          480,
+          960,
+          120,
+          240,
+          840,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          480,
+          960,
+          120,
+          240,
+          840,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "宽深比 3、最小进深",
+      "input": {
+        "width": 720,
+        "height": 240,
+        "entryY": 60,
+        "entryWidth": 120,
+        "exitY": 180,
+        "exitWidth": 120,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          720,
+          240,
+          60,
+          120,
+          180,
+          120
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 120,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          720,
+          240,
+          60,
+          120,
+          180,
+          120
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 120,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "宽深比 3、最大宽度",
+      "input": {
+        "width": 960,
+        "height": 320,
+        "entryY": 120,
+        "entryWidth": 240,
+        "exitY": 200,
+        "exitWidth": 240,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          960,
+          320,
+          120,
+          240,
+          200,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          960,
+          320,
+          120,
+          240,
+          200,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "横向房间、门与墙同高",
+      "input": {
+        "width": 320,
+        "height": 240,
+        "entryY": 120,
+        "entryWidth": 240,
+        "exitY": 120,
+        "exitWidth": 240,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          320,
+          240,
+          120,
+          240,
+          120,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          320,
+          240,
+          120,
+          240,
+          120,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "横向房间、两端最窄门",
+      "input": {
+        "width": 960,
+        "height": 660,
+        "entryY": 30,
+        "entryWidth": 60,
+        "exitY": 630,
+        "exitWidth": 60,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          960,
+          660,
+          30,
+          60,
+          630,
+          60
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 60,
+        "pass": false,
+        "blocked": [
+          "entry",
+          "exit"
+        ]
+      },
+      "actual": {
+        "dimensions": [
+          960,
+          660,
+          30,
+          60,
+          630,
+          60
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 60,
+        "pass": false,
+        "blocked": [
+          "entry",
+          "exit"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "宽深比 1.1",
+      "input": {
+        "width": 726,
+        "height": 660,
+        "entryY": 120,
+        "entryWidth": 240,
+        "exitY": 540,
+        "exitWidth": 240,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          726,
+          660,
+          120,
+          240,
+          540,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          726,
+          660,
+          120,
+          240,
+          540,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "宽深比 2.6",
+      "input": {
+        "width": 624,
+        "height": 240,
+        "entryY": 120,
+        "entryWidth": 240,
+        "exitY": 120,
+        "exitWidth": 240,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          624,
+          240,
+          120,
+          240,
+          120,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          624,
+          240,
+          120,
+          240,
+          120,
+          240
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 240,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "奇数门宽，端部半厘米",
+      "input": {
+        "width": 625,
+        "height": 241,
+        "entryY": 31,
+        "entryWidth": 61,
+        "exitY": 210,
+        "exitWidth": 61,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          625,
+          241,
+          31,
+          61,
+          210,
+          61
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 61,
+        "pass": false,
+        "blocked": [
+          "entry",
+          "exit"
+        ]
+      },
+      "actual": {
+        "dimensions": [
+          625,
+          241,
+          31,
+          61,
+          210,
+          61
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 61,
+        "pass": false,
+        "blocked": [
+          "entry",
+          "exit"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "两端正好允许通过且门位错开",
+      "input": {
+        "width": 320,
+        "height": 240,
+        "entryY": 45,
+        "entryWidth": 90,
+        "exitY": 195,
+        "exitWidth": 90,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          320,
+          240,
+          45,
+          90,
+          195,
+          90
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 90,
+        "pass": true,
+        "blocked": []
+      },
+      "actual": {
+        "dimensions": [
+          320,
+          240,
+          45,
+          90,
+          195,
+          90
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 90,
+        "pass": true,
+        "blocked": []
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "仅入户门过窄",
+      "input": {
+        "width": 510,
+        "height": 350,
+        "entryY": 150,
+        "entryWidth": 88,
+        "exitY": 160,
+        "exitWidth": 110,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          510,
+          350,
+          150,
+          88,
+          160,
+          110
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 88,
+        "pass": false,
+        "blocked": [
+          "entry"
+        ]
+      },
+      "actual": {
+        "dimensions": [
+          510,
+          350,
+          150,
+          88,
+          160,
+          110
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 88,
+        "pass": false,
+        "blocked": [
+          "entry"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "group": "空房",
+      "label": "仅阳台门过窄",
+      "input": {
+        "width": 510,
+        "height": 350,
+        "entryY": 150,
+        "entryWidth": 100,
+        "exitY": 160,
+        "exitWidth": 87,
+        "hasColumn": false,
+        "empty": true
+      },
+      "expected": {
+        "dimensions": [
+          510,
+          350,
+          150,
+          100,
+          160,
+          87
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 87,
+        "pass": false,
+        "blocked": [
+          "exit"
+        ]
+      },
+      "actual": {
+        "dimensions": [
+          510,
+          350,
+          150,
+          100,
+          160,
+          87
+        ],
+        "entities": 0,
+        "custom": true,
+        "roundTrip": true,
+        "width": 87,
+        "pass": false,
+        "blocked": [
+          "exit"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "group": "保留家具",
+      "label": "上墙、下墙与独立摆件",
+      "input": {
+        "width": 660,
+        "height": 360,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": [
+        [
+          270,
+          30
+        ],
+        [
+          270,
+          310
+        ],
+        [
+          459,
+          243
+        ],
+        [
+          82,
+          248
+        ]
+      ],
+      "actual": [
+        [
+          270,
+          30
+        ],
+        [
+          270,
+          310
+        ],
+        [
+          459,
+          243
+        ],
+        [
+          82,
+          248
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "保留家具",
+      "label": "旋转件贴右墙与下墙，扩大后精确回读",
+      "input": {
+        "item": {
+          "id": "A",
+          "name": "橡木边柜",
+          "x": 473.0384757729337,
+          "y": 244.01923788646684,
+          "w": 120,
+          "d": 60,
+          "angle": 30,
+          "style": "oak"
+        },
+        "width": 660,
+        "height": 360,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "centerX": 593.0384757729337,
+        "centerY": 304.01923788646684,
+        "w": 120,
+        "d": 60,
+        "angle": 30,
+        "roundTrip": true
+      },
+      "actual": {
+        "centerX": 593.0384757729337,
+        "centerY": 304.01923788646684,
+        "w": 120,
+        "d": 60,
+        "angle": 30,
+        "roundTrip": true
+      },
+      "ok": true
+    },
+    {
+      "group": "保留家具",
+      "label": "旋转贴墙件随边线移入 420 × 420",
+      "input": {
+        "item": {
+          "id": "A",
+          "name": "橡木边柜",
+          "x": 473.0384757729337,
+          "y": 244.01923788646684,
+          "w": 120,
+          "d": 60,
+          "angle": 30,
+          "style": "oak"
+        },
+        "width": 420,
+        "height": 420,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": false,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "right": 420,
+        "bottom": 420,
+        "roundTrip": true
+      },
+      "actual": {
+        "right": 420,
+        "bottom": 420,
+        "roundTrip": true
+      },
+      "ok": true
+    },
+    {
+      "group": "保留家具",
+      "label": "旋转贴墙件随边线移入 300 × 600",
+      "input": {
+        "item": {
+          "id": "A",
+          "name": "橡木边柜",
+          "x": 473.0384757729337,
+          "y": 244.01923788646684,
+          "w": 120,
+          "d": 60,
+          "angle": 30,
+          "style": "oak"
+        },
+        "width": 300,
+        "height": 600,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": false,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "right": 300,
+        "bottom": 600,
+        "roundTrip": true
+      },
+      "actual": {
+        "right": 300,
+        "bottom": 600,
+        "roundTrip": true
+      },
+      "ok": true
+    },
+    {
+      "group": "清空家具",
+      "label": "缩小房间仍保留固定柱",
+      "input": {
+        "width": 380,
+        "height": 260,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": true,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "items": [],
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "threshold": 90
+      },
+      "actual": {
+        "items": [],
+        "columns": [
+          {
+            "id": "P",
+            "name": "承重柱",
+            "x": 54,
+            "y": 17,
+            "w": 34,
+            "d": 34,
+            "angle": 0,
+            "style": "column"
+          }
+        ],
+        "threshold": 90
+      },
+      "ok": true
+    },
+    {
+      "group": "柱体",
+      "label": "取消后恢复默认柱名及编号",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": false,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "id": "P",
+        "name": "结构柱",
+        "x": 54,
+        "y": 17,
+        "w": 34,
+        "d": 34,
+        "angle": 0,
+        "style": "column"
+      },
+      "actual": {
+        "id": "P",
+        "name": "结构柱",
+        "x": 54,
+        "y": 17,
+        "w": 34,
+        "d": 34,
+        "angle": 0,
+        "style": "column"
+      },
+      "ok": true
+    },
+    {
+      "group": "柱体",
+      "label": "修改固定柱 15 × 15",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": true,
+        "cx": 8,
+        "cy": 8,
+        "cw": 15,
+        "cd": 15
+      },
+      "expected": {
+        "id": "P",
+        "name": "承重柱",
+        "x": 8,
+        "y": 8,
+        "w": 15,
+        "d": 15,
+        "angle": 0,
+        "style": "column"
+      },
+      "actual": {
+        "id": "P",
+        "name": "承重柱",
+        "x": 8,
+        "y": 8,
+        "w": 15,
+        "d": 15,
+        "angle": 0,
+        "style": "column"
+      },
+      "ok": true
+    },
+    {
+      "group": "柱体",
+      "label": "修改固定柱 150 × 150",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": true,
+        "cx": 465,
+        "cy": 225,
+        "cw": 150,
+        "cd": 150
+      },
+      "expected": {
+        "id": "P",
+        "name": "承重柱",
+        "x": 465,
+        "y": 225,
+        "w": 150,
+        "d": 150,
+        "angle": 0,
+        "style": "column"
+      },
+      "actual": {
+        "id": "P",
+        "name": "承重柱",
+        "x": 465,
+        "y": 225,
+        "w": 150,
+        "d": 150,
+        "angle": 0,
+        "style": "column"
+      },
+      "ok": true
+    },
+    {
+      "group": "柱体",
+      "label": "修改固定柱 40 × 70",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": true,
+        "cx": 270,
+        "cy": 149,
+        "cw": 40,
+        "cd": 70
+      },
+      "expected": {
+        "id": "P",
+        "name": "承重柱",
+        "x": 270,
+        "y": 149,
+        "w": 40,
+        "d": 70,
+        "angle": 0,
+        "style": "column"
+      },
+      "actual": {
+        "id": "P",
+        "name": "承重柱",
+        "x": 270,
+        "y": 149,
+        "w": 40,
+        "d": 70,
+        "angle": 0,
+        "style": "column"
+      },
+      "ok": true
+    },
+    {
+      "group": "家具导入",
+      "label": "原图单人椅",
+      "input": {
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 540,
+          "height": 300,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "Z",
+              "name": "单人椅",
+              "w": 50,
+              "d": 42,
+              "angle": 15,
+              "style": "seat",
+              "x": 180,
+              "y": 150
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "id": "Z",
+        "name": "单人椅",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "seat",
+        "x": 180,
+        "y": 150
+      },
+      "actual": {
+        "id": "Z",
+        "name": "单人椅",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "seat",
+        "x": 180,
+        "y": 150
+      },
+      "ok": true
+    },
+    {
+      "group": "家具导入",
+      "label": "自定义单人椅",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 660,
+          "height": 360,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [],
+          "items": [
+            {
+              "id": "Z",
+              "name": "单人椅",
+              "w": 50,
+              "d": 42,
+              "angle": 15,
+              "style": "seat",
+              "x": 605,
+              "y": 150
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "id": "Z",
+        "name": "单人椅",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "seat",
+        "x": 605,
+        "y": 150
+      },
+      "actual": {
+        "id": "Z",
+        "name": "单人椅",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "seat",
+        "x": 605,
+        "y": 150
+      },
+      "ok": true
+    },
+    {
+      "group": "家具导入",
+      "label": "原图换鞋凳",
+      "input": {
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 540,
+          "height": 300,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "Z",
+              "name": "换鞋凳",
+              "w": 50,
+              "d": 42,
+              "angle": 15,
+              "style": "bench",
+              "x": 180,
+              "y": 150
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "id": "Z",
+        "name": "换鞋凳",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "bench",
+        "x": 180,
+        "y": 150
+      },
+      "actual": {
+        "id": "Z",
+        "name": "换鞋凳",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "bench",
+        "x": 180,
+        "y": 150
+      },
+      "ok": true
+    },
+    {
+      "group": "家具导入",
+      "label": "自定义换鞋凳",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 660,
+          "height": 360,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [],
+          "items": [
+            {
+              "id": "Z",
+              "name": "换鞋凳",
+              "w": 50,
+              "d": 42,
+              "angle": 15,
+              "style": "bench",
+              "x": 605,
+              "y": 150
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "id": "Z",
+        "name": "换鞋凳",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "bench",
+        "x": 605,
+        "y": 150
+      },
+      "actual": {
+        "id": "Z",
+        "name": "换鞋凳",
+        "w": 50,
+        "d": 42,
+        "angle": 15,
+        "style": "bench",
+        "x": 605,
+        "y": 150
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "宽度下限",
+      "input": {
+        "width": 239,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "宽度"
+      },
+      "actual": {
+        "error": "房间宽度须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "宽度上限",
+      "input": {
+        "width": 961,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "宽度"
+      },
+      "actual": {
+        "error": "房间宽度须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "进深下限",
+      "input": {
+        "width": 540,
+        "height": 239,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "进深"
+      },
+      "actual": {
+        "error": "房间进深须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "进深上限",
+      "input": {
+        "width": 540,
+        "height": 961,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "进深"
+      },
+      "actual": {
+        "error": "房间进深须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "纵向进深超出 1 厘米",
+      "input": {
+        "width": 240,
+        "height": 481,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "比"
+      },
+      "actual": {
+        "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "横向宽度超出 1 厘米",
+      "input": {
+        "width": 721,
+        "height": 240,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "比"
+      },
+      "actual": {
+        "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "最大进深时宽度少 1 厘米",
+      "input": {
+        "width": 479,
+        "height": 960,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "比"
+      },
+      "actual": {
+        "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "最大宽度时进深少 1 厘米",
+      "input": {
+        "width": 960,
+        "height": 319,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "比"
+      },
+      "actual": {
+        "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "尺寸含小数",
+      "input": {
+        "width": 540,
+        "height": 300.1,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "房间进深须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "字符串尺寸",
+      "input": {
+        "width": "540",
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "房间宽度须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "宽度空值",
+      "input": {
+        "width": null,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "房间宽度须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "开关非布尔",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": 1,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "清空"
+      },
+      "actual": {
+        "error": "请明确选择是否保留柱体和是否清空家具。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱体开关非布尔",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": "false",
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱体"
+      },
+      "actual": {
+        "error": "请明确选择是否保留柱体和是否清空家具。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "多余字段",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34,
+        "depth": 300
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "字段"
+      },
+      "actual": {
+        "error": "请完整填写房间尺寸和两个门洞的参数，并检查是否有多余字段。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "门宽下限",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 59,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "入户门"
+      },
+      "actual": {
+        "error": "入户门宽度须为 60–240 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "门宽上限",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 241,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "阳台门"
+      },
+      "actual": {
+        "error": "阳台门宽度须为 60–240 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "门宽小数",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 90.5,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "入户门宽度须为 60–240 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "门中心小数",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 149.5,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "阳台门中心距上边线的距离须为 90–210 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "入户端越界半厘米",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 60,
+        "entryWidth": 121,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "入户门"
+      },
+      "actual": {
+        "error": "入户门中心距上边线的距离须为 61–239 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "阳台端越界半厘米",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 240,
+        "exitWidth": 121,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "阳台门"
+      },
+      "actual": {
+        "error": "阳台门中心距上边线的距离须为 61–239 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱宽下限",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 14,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱宽"
+      },
+      "actual": {
+        "error": "柱宽须为 15–150 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱深上限",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 151
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱深"
+      },
+      "actual": {
+        "error": "柱深须为 15–150 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱中心坐标小数",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 65.1,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "柱中心 X须为 17–523 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱左越界",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 16,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱中心"
+      },
+      "actual": {
+        "error": "柱中心 X须为 17–523 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱右越界",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 524,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱中心"
+      },
+      "actual": {
+        "error": "柱中心 X须为 17–523 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱下越界",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 284,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱中心"
+      },
+      "actual": {
+        "error": "柱中心 Y须为 17–283 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "柱与家具重叠",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 270,
+        "cy": 30,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "重叠"
+      },
+      "actual": {
+        "error": "家具 A 与固定柱 P 占地重叠。请调整尺寸、位置，或选择清空家具。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缩小后原家具越界",
+      "input": {
+        "width": 380,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "越出"
+      },
+      "actual": {
+        "error": "家具 C 越出新房间边线。请调整尺寸、位置，或选择清空家具。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "未启用柱体仍有非数值字段",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": false,
+        "empty": false,
+        "cx": "10",
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "未启用的柱体参数请留空或传入整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缺少 width",
+      "input": {
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "填写"
+      },
+      "actual": {
+        "error": "请完整填写房间尺寸和两个门洞的参数，并检查是否有多余字段。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缺少 entryY",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "填写"
+      },
+      "actual": {
+        "error": "请完整填写房间尺寸和两个门洞的参数，并检查是否有多余字段。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缺少 exitWidth",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "填写"
+      },
+      "actual": {
+        "error": "请完整填写房间尺寸和两个门洞的参数，并检查是否有多余字段。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缺少 hasColumn",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "填写"
+      },
+      "actual": {
+        "error": "请完整填写房间尺寸和两个门洞的参数，并检查是否有多余字段。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缺少 empty",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34,
+        "cd": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "填写"
+      },
+      "actual": {
+        "error": "请完整填写房间尺寸和两个门洞的参数，并检查是否有多余字段。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "缺少 cd",
+      "input": {
+        "width": 540,
+        "height": 300,
+        "entryY": 150,
+        "entryWidth": 180,
+        "exitY": 150,
+        "exitWidth": 180,
+        "hasColumn": true,
+        "empty": false,
+        "cx": 54,
+        "cy": 17,
+        "cw": 34
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "填写"
+      },
+      "actual": {
+        "error": "请填写柱体中心坐标、宽度和进深。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法编辑",
+      "label": "右墙内移导致两件重叠",
+      "input": {
+        "before": [
+          {
+            "id": "A",
+            "name": "橡木边柜",
+            "x": 280,
+            "y": 100,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          },
+          {
+            "id": "B",
+            "name": "橡木边柜",
+            "x": 480,
+            "y": 100,
+            "w": 120,
+            "d": 60,
+            "angle": 0,
+            "style": "oak"
+          }
+        ],
+        "shrink": {
+          "width": 440,
+          "height": 300,
+          "entryY": 150,
+          "entryWidth": 180,
+          "exitY": 150,
+          "exitWidth": 180,
+          "hasColumn": true,
+          "empty": false,
+          "cx": 54,
+          "cy": 17,
+          "cw": 34,
+          "cd": 34
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "重叠"
+      },
+      "actual": {
+        "error": "家具 A 与家具 B 占地重叠。请调整尺寸、位置，或选择清空家具。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "缺少新格式标记",
+      "input": {
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "尺寸"
+      },
+      "actual": {
+        "error": "房间尺寸已改变。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "标记错误",
+      "input": {
+        "schema": "qichi.room/2",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "版本"
+      },
+      "actual": {
+        "error": "方案版本不受支持，请使用本工具导出的 JSON 文件。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "标记为空",
+      "input": {
+        "schema": null,
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "版本"
+      },
+      "actual": {
+        "error": "方案版本不受支持，请使用本工具导出的 JSON 文件。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "多出说明字段",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        },
+        "note": "示例"
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "JSON"
+      },
+      "actual": {
+        "error": "请使用栖尺导出的厘米制 JSON 方案。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "图纸名被改变",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "另一套",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "名称"
+      },
+      "actual": {
+        "error": "户型名称、说明或图纸字段已改变。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "入户门字段缺失",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "参数"
+      },
+      "actual": {
+        "error": "请检查入户门与阳台门的参数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "门洞多出字段",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180,
+              "name": "侧门"
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "参数"
+      },
+      "actual": {
+        "error": "请检查入户门与阳台门的参数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "门端越界",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 10,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "阳台门"
+      },
+      "actual": {
+        "error": "阳台门中心距上边线的距离须为 90–290 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "房间宽度小数",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 540.25,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "整数"
+      },
+      "actual": {
+        "error": "房间宽度须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "导入过窄纵向房间",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 240,
+          "height": 481,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "比"
+      },
+      "actual": {
+        "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "导入过宽横向房间",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 721,
+          "height": 240,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "比"
+      },
+      "actual": {
+        "error": "房间宽度与进深之比须在 0.5 至 3 之间。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "导入进深超限",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 961,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "进深"
+      },
+      "actual": {
+        "error": "房间进深须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "导入宽度不足",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 239,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "宽度"
+      },
+      "actual": {
+        "error": "房间宽度须为 240–960 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "柱编号不合法",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "Z",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "固定柱"
+      },
+      "actual": {
+        "error": "固定柱编号、名称、类型或角度无效。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "柱类型改变",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "seat"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "固定柱"
+      },
+      "actual": {
+        "error": "固定柱编号、名称、类型或角度无效。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "柱名称改变",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "陌生名称",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "固定柱"
+      },
+      "actual": {
+        "error": "固定柱编号、名称、类型或角度无效。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "旋转固定柱",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 15,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "固定柱"
+      },
+      "actual": {
+        "error": "固定柱编号、名称、类型或角度无效。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "多柱",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            },
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "一根"
+      },
+      "actual": {
+        "error": "自定义房间只支持一根固定柱。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "柱坐标越界",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 0,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "柱中心"
+      },
+      "actual": {
+        "error": "柱中心 X须为 17–623 厘米的整数。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "柱体额外字段",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column",
+              "foot": true
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "固定柱"
+      },
+      "actual": {
+        "error": "固定柱编号、名称、类型或角度无效。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "占地越界",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 10,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "越出"
+      },
+      "actual": {
+        "error": "家具 A 越出了房间边线。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "家具间重叠",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 330,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "重叠"
+      },
+      "actual": {
+        "error": "图中 A 与 B 占地重叠，请检查方案。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "导入时柱体碰撞",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 270,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "重叠"
+      },
+      "actual": {
+        "error": "图中 A 与 P 占地重叠，请检查方案。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "空房柱号被冒用",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [],
+          "items": [
+            {
+              "id": "P",
+              "name": "小桌",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "编号"
+      },
+      "actual": {
+        "error": "第 1 件家具的编号无效、重复或已用于固定柱。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "家具类型错配",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 90,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "换鞋凳",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "seat"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "目录"
+      },
+      "actual": {
+        "error": "第 1 件家具的编号、名称和类型与家具目录不匹配。"
+      },
+      "ok": true
+    },
+    {
+      "group": "非法导入",
+      "label": "虚构通行要求",
+      "input": {
+        "schema": "qichi.room/1",
+        "unit": "cm",
+        "plan": {
+          "id": "rotate",
+          "name": "客厅 · 旋转边柜",
+          "hint": "将边柜旋转 90°，观察通道变化。",
+          "width": 640,
+          "height": 380,
+          "threshold": 59,
+          "doors": {
+            "entry": {
+              "y": 150,
+              "width": 180
+            },
+            "exit": {
+              "y": 150,
+              "width": 180
+            }
+          },
+          "columns": [
+            {
+              "id": "P",
+              "name": "承重柱",
+              "x": 54,
+              "y": 17,
+              "w": 34,
+              "d": 34,
+              "angle": 0,
+              "style": "column"
+            }
+          ],
+          "items": [
+            {
+              "id": "A",
+              "name": "橡木边柜",
+              "x": 270,
+              "y": 30,
+              "w": 120,
+              "d": 60,
+              "angle": 0,
+              "style": "oak"
+            },
+            {
+              "id": "B",
+              "name": "坐榻柜",
+              "x": 270,
+              "y": 330,
+              "w": 180,
+              "d": 100,
+              "angle": 0,
+              "style": "bench"
+            },
+            {
+              "id": "C",
+              "name": "圆角边桌",
+              "x": 459,
+              "y": 243,
+              "w": 76,
+              "d": 74,
+              "angle": 0,
+              "style": "table"
+            },
+            {
+              "id": "D",
+              "name": "单人沙发",
+              "x": 82,
+              "y": 248,
+              "w": 92,
+              "d": 96,
+              "angle": 0,
+              "style": "seat"
+            }
+          ]
+        },
+        "analysis": {
+          "pass": true,
+          "clearance": 9999
+        }
+      },
+      "expected": {
+        "reject": true,
+        "reasonMatches": "通道宽度"
+      },
+      "actual": {
+        "error": "最小通道宽度须为 60–150 厘米的整数。"
+      },
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "passed": true
+}

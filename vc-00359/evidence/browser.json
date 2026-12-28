@@ -1,0 +1,3925 @@
+{
+  "engine": "Chrome headless",
+  "isolation": "fresh file URL / offline / service workers blocked",
+  "time": "2026-12-28T11:35:55.341Z",
+  "runs": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "touchEmulation": false,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S00.png"
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S01.png"
+        },
+        {
+          "code": "S02",
+          "expected": "A 顺时针 90°，净宽 80 cm，室内受阻",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S02.png"
+        },
+        {
+          "code": "S03",
+          "expected": "撤销恢复原图，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": true,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S04",
+          "expected": "重做恢复旋转图，净宽 80 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S12a",
+          "expected": "等宽要求 80 cm 可通行",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 80,
+            "cm": 80,
+            "verdict": "可通行",
+            "reason": "净宽刚好达标，未留额外余量。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S12b",
+          "expected": "提高至 81 cm 受阻",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 81,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 1 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S14",
+          "expected": "重置恢复客厅初始数据，未保存",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S05",
+          "expected": "A 拖入 B，显示碰撞并回滚至 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": "橡木边柜与坐榻柜重叠，已恢复原位置",
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S05.png"
+        },
+        {
+          "code": "S06",
+          "expected": "鞋柜移入门洞，保留位置并提示入口受阻",
+          "actual": {
+            "scene": "玄关 · 门洞避让",
+            "threshold": 90,
+            "cm": 60,
+            "verdict": "入口受阻",
+            "reason": "入户门被挡，请将家具移出门洞。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                60,
+                150,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ]
+            ],
+            "form": [
+              60,
+              150,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.60 m00.51 m净面积 16.04 m²63.25 cm",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S06.png"
+        },
+        {
+          "code": "B0",
+          "expected": "调整前的书房，双柜各 110 cm，室内受阻",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                55,
+                120,
+                110,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-B0.png"
+        },
+        {
+          "code": "S07",
+          "expected": "保存 90 cm 柜，摘要显示 100 cm 可通行",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": true
+            },
+            "dialog": "方案已保存书房 · 对向双柜 · 3 件家具可通行净宽 100 cm 要求 90 cmA 北侧书柜120 × 90 cm 0°B 南侧书柜180 × 110 cm 0°C 工作桌108 × 84 cm 0°本页为每张图保留最近一次保存。刷新或关闭前，请导出 JSON 留档。导出 JSON返回编辑",
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S07.png"
+        },
+        {
+          "code": "S08",
+          "expected": "返回无旧选择，保存仍可恢复",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-S08.png"
+        },
+        {
+          "code": "S09",
+          "expected": "未保存的新修改净宽 80 cm，下载快照保持 90 cm 深",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                55,
+                120,
+                110,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              55,
+              120,
+              110
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": true,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S10",
+          "expected": "恢复已存书房，净宽 100 cm",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": "已恢复保存时的布局与通行要求。",
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S11",
+          "expected": "JSON 保持原数值，SVG 可离线解码，界面保持",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": "已恢复保存时的布局与通行要求。",
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S13a",
+          "expected": "新增一张桌，计数增一",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [
+              "D"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ],
+              [
+                "D",
+                112.5,
+                30,
+                75,
+                60,
+                0
+              ]
+            ],
+            "form": [
+              112.5,
+              30,
+              75,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": true,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.00 m00.51 m净面积 16.08 m²60 cm",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S13b",
+          "expected": "删除新增件并清空选择",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "T1",
+          "expected": "绕柱图实际最大宽 96.60745 cm，90 cm 可通行",
+          "actual": {
+            "scene": "餐厅 · 绕柱通行",
+            "threshold": 90,
+            "cm": 96.61,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 6.61 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                160,
+                98,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                132,
+                70,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                108,
+                60,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台6.00 m3.60 mABC96.61 cm00.51 m净面积 21.02 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-T1.png"
+        },
+        {
+          "code": "T2",
+          "expected": "净宽 96.61 cm，要求 97 cm 时受阻，提示差额 0.39 cm",
+          "actual": {
+            "scene": "餐厅 · 绕柱通行",
+            "threshold": 97,
+            "cm": 96.61,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 0.39 cm，可试着旋转或减小进深。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                160,
+                98,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                132,
+                70,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                108,
+                60,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台6.00 m3.60 mABC96.61 cm00.51 m净面积 21.02 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "desktop-T2.png"
+        },
+        {
+          "code": "drag",
+          "expected": "沿图纸拖入门洞，中心偏差 ≤ 2 cm",
+          "actual": {
+            "scene": "玄关 · 门洞避让",
+            "threshold": 90,
+            "cm": 60,
+            "verdict": "入口受阻",
+            "reason": "入户门被挡，请将家具移出门洞。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                60,
+                150,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ]
+            ],
+            "form": [
+              60,
+              150,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.60 m00.51 m净面积 16.04 m²63.25 cm",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "keys",
+          "expected": "方向键移动 1 cm，Shift 组合移动 10 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 130,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 40 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                271,
+                40,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              271,
+              40,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.30 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": [
+        {
+          "button": "json",
+          "name": "栖尺-depth.json",
+          "length": 1330,
+          "sha256": "039ef71439297c01090e625959c892d92d51233bfb1a32b9bdf32b1f6b4ad6c6",
+          "scene": "depth",
+          "items": [
+            [
+              "A",
+              270,
+              45,
+              120,
+              90,
+              0
+            ],
+            [
+              "B",
+              270,
+              245,
+              180,
+              110,
+              0
+            ],
+            [
+              "C",
+              449,
+              42,
+              108,
+              84,
+              0
+            ]
+          ],
+          "threshold": 90,
+          "analysis": {
+            "clearance": 100,
+            "pass": true,
+            "blocked": [],
+            "path": [
+              {
+                "x": 0,
+                "y": 140
+              },
+              {
+                "x": 540,
+                "y": 140
+              }
+            ]
+          }
+        },
+        {
+          "button": "json",
+          "name": "栖尺-depth.json",
+          "length": 1330,
+          "sha256": "039ef71439297c01090e625959c892d92d51233bfb1a32b9bdf32b1f6b4ad6c6",
+          "scene": "depth",
+          "items": [
+            [
+              "A",
+              270,
+              45,
+              120,
+              90,
+              0
+            ],
+            [
+              "B",
+              270,
+              245,
+              180,
+              110,
+              0
+            ],
+            [
+              "C",
+              449,
+              42,
+              108,
+              84,
+              0
+            ]
+          ],
+          "threshold": 90,
+          "analysis": {
+            "clearance": 100,
+            "pass": true,
+            "blocked": [],
+            "path": [
+              {
+                "x": 0,
+                "y": 140
+              },
+              {
+                "x": 540,
+                "y": 140
+              }
+            ]
+          }
+        },
+        {
+          "button": "export",
+          "name": "栖尺-depth.svg",
+          "length": 26087,
+          "sha256": "09f90f574f4c201331483afe7090990ac47e59aa4abdf958f78baa5c550cb997",
+          "svg": {
+            "root": "svg",
+            "viewBox": "-58 -76 656 455",
+            "decoded": [
+              1312,
+              910
+            ],
+            "darkPixels": 6653,
+            "drawnPixels": 79200,
+            "hasRemoteReference": false,
+            "labels": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²栖尺 书房 · 对向双柜 可通行 净宽 100 cm 要求 90 cm平面摆放模拟 · 以现场测量为准"
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S02",
+          "expected": "A 顺时针 90°，净宽 80 cm，室内受阻",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "touch-S02.png"
+        },
+        {
+          "code": "S03",
+          "expected": "撤销恢复原图，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": true,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S04",
+          "expected": "重做恢复旋转图，净宽 80 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S12a",
+          "expected": "等宽要求 80 cm 可通行",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 80,
+            "cm": 80,
+            "verdict": "可通行",
+            "reason": "净宽刚好达标，未留额外余量。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S12b",
+          "expected": "提高至 81 cm 受阻",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 81,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 1 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                120,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S14",
+          "expected": "重置恢复客厅初始数据，未保存",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S05",
+          "expected": "A 拖入 B，显示碰撞并回滚至 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": "橡木边柜与坐榻柜重叠，已恢复原位置",
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S06",
+          "expected": "鞋柜移入门洞，保留位置并提示入口受阻",
+          "actual": {
+            "scene": "玄关 · 门洞避让",
+            "threshold": 90,
+            "cm": 60,
+            "verdict": "入口受阻",
+            "reason": "入户门被挡，请将家具移出门洞。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                60,
+                150,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ]
+            ],
+            "form": [
+              60,
+              150,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.60 m00.51 m净面积 16.04 m²63.25 cm",
+            "online": false
+          },
+          "ok": true,
+          "image": "touch-S06.png"
+        },
+        {
+          "code": "B0",
+          "expected": "调整前的书房，双柜各 110 cm，室内受阻",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                55,
+                120,
+                110,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S07",
+          "expected": "保存 90 cm 柜，摘要显示 100 cm 可通行",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": true
+            },
+            "dialog": "方案已保存书房 · 对向双柜 · 3 件家具可通行净宽 100 cm 要求 90 cmA 北侧书柜120 × 90 cm 0°B 南侧书柜180 × 110 cm 0°C 工作桌108 × 84 cm 0°本页为每张图保留最近一次保存。刷新或关闭前，请导出 JSON 留档。导出 JSON返回编辑",
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S08",
+          "expected": "返回无旧选择，保存仍可恢复",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true,
+          "image": "touch-S08.png"
+        },
+        {
+          "code": "S09",
+          "expected": "未保存的新修改净宽 80 cm，下载快照保持 90 cm 深",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 80,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 10 cm，可试着旋转或减小进深。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                55,
+                120,
+                110,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              55,
+              120,
+              110
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": true,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.80 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S10",
+          "expected": "恢复已存书房，净宽 100 cm",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": "已恢复保存时的布局与通行要求。",
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S11",
+          "expected": "JSON 保持原数值，SVG 可离线解码，界面保持",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": "已恢复保存时的布局与通行要求。",
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S13a",
+          "expected": "新增一张桌，计数增一",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [
+              "D"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ],
+              [
+                "D",
+                112.5,
+                30,
+                75,
+                60,
+                0
+              ]
+            ],
+            "form": [
+              112.5,
+              30,
+              75,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": true,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.00 m00.51 m净面积 16.08 m²60 cm",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S13b",
+          "expected": "删除新增件并清空选择",
+          "actual": {
+            "scene": "书房 · 对向双柜",
+            "threshold": 90,
+            "cm": 100,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 10 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                45,
+                120,
+                90,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                180,
+                110,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                108,
+                84,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": true,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "T1",
+          "expected": "绕柱图实际最大宽 96.60745 cm，90 cm 可通行",
+          "actual": {
+            "scene": "餐厅 · 绕柱通行",
+            "threshold": 90,
+            "cm": 96.61,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 6.61 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                160,
+                98,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                132,
+                70,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                108,
+                60,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台6.00 m3.60 mABC96.61 cm00.51 m净面积 21.02 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "T2",
+          "expected": "净宽 96.61 cm，要求 97 cm 时受阻，提示差额 0.39 cm",
+          "actual": {
+            "scene": "餐厅 · 绕柱通行",
+            "threshold": 97,
+            "cm": 96.61,
+            "verdict": "室内受阻",
+            "reason": "最窄处还差 0.39 cm，可试着旋转或减小进深。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                160,
+                98,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                132,
+                70,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                108,
+                60,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台6.00 m3.60 mABC96.61 cm00.51 m净面积 21.02 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "drag",
+          "expected": "沿图纸拖入门洞，中心偏差 ≤ 2 cm",
+          "actual": {
+            "scene": "玄关 · 门洞避让",
+            "threshold": 90,
+            "cm": 60,
+            "verdict": "入口受阻",
+            "reason": "入户门被挡，请将家具移出门洞。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                60,
+                150,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ]
+            ],
+            "form": [
+              60,
+              150,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": true,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABC0.60 m00.51 m净面积 16.04 m²63.25 cm",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": [
+        {
+          "button": "json",
+          "name": "栖尺-depth.json",
+          "length": 1330,
+          "sha256": "039ef71439297c01090e625959c892d92d51233bfb1a32b9bdf32b1f6b4ad6c6",
+          "scene": "depth",
+          "items": [
+            [
+              "A",
+              270,
+              45,
+              120,
+              90,
+              0
+            ],
+            [
+              "B",
+              270,
+              245,
+              180,
+              110,
+              0
+            ],
+            [
+              "C",
+              449,
+              42,
+              108,
+              84,
+              0
+            ]
+          ],
+          "threshold": 90,
+          "analysis": {
+            "clearance": 100,
+            "pass": true,
+            "blocked": [],
+            "path": [
+              {
+                "x": 0,
+                "y": 140
+              },
+              {
+                "x": 540,
+                "y": 140
+              }
+            ]
+          }
+        },
+        {
+          "button": "json",
+          "name": "栖尺-depth.json",
+          "length": 1330,
+          "sha256": "039ef71439297c01090e625959c892d92d51233bfb1a32b9bdf32b1f6b4ad6c6",
+          "scene": "depth",
+          "items": [
+            [
+              "A",
+              270,
+              45,
+              120,
+              90,
+              0
+            ],
+            [
+              "B",
+              270,
+              245,
+              180,
+              110,
+              0
+            ],
+            [
+              "C",
+              449,
+              42,
+              108,
+              84,
+              0
+            ]
+          ],
+          "threshold": 90,
+          "analysis": {
+            "clearance": 100,
+            "pass": true,
+            "blocked": [],
+            "path": [
+              {
+                "x": 0,
+                "y": 140
+              },
+              {
+                "x": 540,
+                "y": 140
+              }
+            ]
+          }
+        },
+        {
+          "button": "export",
+          "name": "栖尺-depth.svg",
+          "length": 26087,
+          "sha256": "09f90f574f4c201331483afe7090990ac47e59aa4abdf958f78baa5c550cb997",
+          "svg": {
+            "root": "svg",
+            "viewBox": "-58 -76 656 455",
+            "decoded": [
+              1312,
+              910
+            ],
+            "darkPixels": 6653,
+            "drawnPixels": 79200,
+            "hasRemoteReference": false,
+            "labels": "入户门阳台5.40 m3.00 mABC1.00 m00.51 m净面积 16.08 m²栖尺 书房 · 对向双柜 可通行 净宽 100 cm 要求 90 cm平面摆放模拟 · 以现场测量为准"
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": []
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": []
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": []
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": []
+    },
+    {
+      "viewport": [
+        901,
+        700
+      ],
+      "touchEmulation": false,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": []
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "touchEmulation": false,
+      "states": [
+        {
+          "code": "S00",
+          "expected": "客厅未选中，90 cm 要求，净宽 140 cm",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": null,
+            "controls": {
+              "apply": false,
+              "rotation": false,
+              "remove": false,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "S01",
+          "expected": "选中 A，回显 270,30,120,60",
+          "actual": {
+            "scene": "客厅 · 旋转边柜",
+            "threshold": 90,
+            "cm": 140,
+            "verdict": "可通行",
+            "reason": "入口至阳台连通，最窄处余量 50 cm。",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                120,
+                60,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                180,
+                100,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                76,
+                74,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                92,
+                96,
+                0
+              ]
+            ],
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "controls": {
+              "apply": false,
+              "rotation": true,
+              "remove": true,
+              "undo": false,
+              "redo": false,
+              "restore": false,
+              "json": false,
+              "save": true,
+              "back": false
+            },
+            "dialog": null,
+            "toast": null,
+            "overflow": 0,
+            "mapText": "入户门阳台5.40 m3.00 mABCD1.40 m00.51 m净面积 16.08 m²",
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "extras": []
+    }
+  ],
+  "issues": [],
+  "files": {
+    "index.html": "df067074f0ef191161af9c8b0461a7f0abfb754a0429157481f9da5877d0ada1",
+    "app.js": "8a49ac875f58ed1802798b6e7f178816cf6a8aaa9b275bc0cf1d64125889d06b",
+    "geometry.js": "260614098a1eaa6eac05c432b8e0c3ef085b5a5af4b65be4211d681c5d3f1eec",
+    "drawing.js": "33d0657e4778fbe863335f63a2f5917258f30129e9e8ecfd43757a1271be4191",
+    "style.css": "4814f504e93e5005e866685234f79497c998240b695cf31329a650e413332558",
+    "field.css": "ad49e921ae01e9ade144c48d10483769492911d63e6687269d23cc95f524db5f",
+    "walk.js": "5fc53bbdfa7bb43054f4e6771c6d23761911e6949572b44bfe2d91ccbdf1135f",
+    "room.js": "45f16b23937bbd988fc828110368b15b3f819bee2d58d67a3848931777fcbe95",
+    "takeaway.js": "4acc9452bdb51e4486146297e96b9d1b95349c1eadff8a3433d1d736124332aa",
+    "compare.js": "2e4b2af5bde64c795ea16a8478eef36a1dfbc3265c6d18a94c508438deb1ffc2",
+    "suggest.js": "3f909a7b87dcf8c24b780afaf115e56a51054e5d4e0c5b188d4cce4566964008",
+    "measure.js": "15c9260ed322faf44246b656b705191e12410799a0749dd7ea22518df5754479",
+    "axon.js": "2a278d926434a7c4309d0a47ec76595fa5fb6176e0a4330c638c8d789ef64366",
+    "inputs/plans.json": "f3793d771e7f6d71a1b79d4e7a369b6dcd663933706081d00556c8c9d4caac4a",
+    "inputs/states.csv": "94758a606529ac2d8c73a7cc3eaadbe8371f30f58fadd8d06d889067a28984df"
+  },
+  "chrome": "159.0.8154.113",
+  "passed": true
+}

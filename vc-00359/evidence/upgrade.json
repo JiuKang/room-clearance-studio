@@ -1,0 +1,4619 @@
+{
+  "time": "2026-12-28T11:35:55.341Z",
+  "engine": "Chrome headless",
+  "isolation": "file URL, fresh offline contexts, service workers blocked",
+  "units": "cm",
+  "files": {
+    "app.js": "8a49ac875f58ed1802798b6e7f178816cf6a8aaa9b275bc0cf1d64125889d06b",
+    "axon.js": "2a278d926434a7c4309d0a47ec76595fa5fb6176e0a4330c638c8d789ef64366",
+    "compare.js": "2e4b2af5bde64c795ea16a8478eef36a1dfbc3265c6d18a94c508438deb1ffc2",
+    "drawing.js": "33d0657e4778fbe863335f63a2f5917258f30129e9e8ecfd43757a1271be4191",
+    "field.css": "ad49e921ae01e9ade144c48d10483769492911d63e6687269d23cc95f524db5f",
+    "geometry.js": "260614098a1eaa6eac05c432b8e0c3ef085b5a5af4b65be4211d681c5d3f1eec",
+    "index.html": "df067074f0ef191161af9c8b0461a7f0abfb754a0429157481f9da5877d0ada1",
+    "measure.js": "15c9260ed322faf44246b656b705191e12410799a0749dd7ea22518df5754479",
+    "room.js": "45f16b23937bbd988fc828110368b15b3f819bee2d58d67a3848931777fcbe95",
+    "style.css": "4814f504e93e5005e866685234f79497c998240b695cf31329a650e413332558",
+    "suggest.js": "3f909a7b87dcf8c24b780afaf115e56a51054e5d4e0c5b188d4cce4566964008",
+    "takeaway.js": "4acc9452bdb51e4486146297e96b9d1b95349c1eadff8a3433d1d736124332aa",
+    "walk.js": "5fc53bbdfa7bb43054f4e6771c6d23761911e6949572b44bfe2d91ccbdf1135f",
+    "inputs/plans.json": "f3793d771e7f6d71a1b79d4e7a369b6dcd663933706081d00556c8c9d4caac4a"
+  },
+  "runs": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "touchEmulation": false,
+      "states": [
+        {
+          "code": "U01",
+          "expected": "客厅原图，平面 100%，未选中",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U01a",
+          "expected": "原图可自动预览 140 → 80 cm，底图暂时不变",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "−60 cm",
+            "pairedWidths": [
+              140,
+              80
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U01b",
+          "expected": "应用试摆改变底图，保存快照逐字节不变",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "−60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U01c",
+          "expected": "撤销一次复原到 140 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "−60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U02",
+          "expected": "立体视图可选 A，尺寸与平面相同",
+          "actual": {
+            "activeView": "axon",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "desktop-axon.png",
+            "sha256": "3e74df0c62d0d98512a0e11a53ca5f48e98b237993db3577f077380556c42430"
+          },
+          "ok": true
+        },
+        {
+          "code": "U03",
+          "expected": "更换朝向只改变投影，家具参数保持",
+          "actual": {
+            "activeView": "axon",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false,
+            "projectionChanged": true
+          },
+          "ok": true
+        },
+        {
+          "code": "U03b",
+          "expected": "立体 SVG 单独离线解码，家具有可见投影",
+          "actual": {
+            "activeView": "axon",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U04",
+          "expected": "切回平面，原布局完整",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-B",
+          "expected": "A 至 B 为 140 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-top",
+          "expected": "A 至 top 为 0 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "top",
+            "distance": "0 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-right",
+          "expected": "A 至 right 为 210 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "right",
+            "distance": "210 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-bottom",
+          "expected": "A 至 bottom 为 240 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "bottom",
+            "distance": "240 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-left",
+          "expected": "A 至 left 为 210 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "left",
+            "distance": "210 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-P",
+          "expected": "A 至 P 为 139 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "P",
+            "distance": "139 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "desktop-measure.png",
+            "sha256": "0da0e99d74323f25a4384736a0056bd8d3ce2d6bf2021e59dac4b4f21f68acf1"
+          },
+          "ok": true
+        },
+        {
+          "code": "U06",
+          "expected": "旋转 A 后同步测距至 B 为 80 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U07",
+          "expected": "当前方案相对原图少 60 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "−60 cm",
+            "pairedWidths": [
+              140,
+              80
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "desktop-compare.png",
+            "sha256": "53525cb0cb48390c7ade3d232fd9d16856bcbf71623106d2720b97884d33214f"
+          },
+          "ok": true
+        },
+        {
+          "code": "U08",
+          "expected": "两图 SVG 可解码，含两个门洞组、140 和 80 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "−60 cm",
+            "pairedWidths": [
+              140,
+              80
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09",
+          "expected": "关闭对照后未改变布局",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "−60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09a",
+          "expected": "预览可通行建议，80 → 140 cm，未应用前原图保持",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "+60 cm",
+            "pairedWidths": [
+              80,
+              140
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "desktop-suggest.png",
+            "sha256": "4c1739e6d64bdfe52e4890aad9360d2fc802dcdae42eec61c42018c5b590796e"
+          },
+          "ok": true
+        },
+        {
+          "code": "U09b",
+          "expected": "应用建议，不改变尺寸或要求",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09c",
+          "expected": "撤销建议，回到原先受阻状态",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U10",
+          "expected": "已保存的旋转布局为基准，重置后增加 60 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "+60 cm",
+            "pairedWidths": [
+              80,
+              140
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U11",
+          "expected": "放大时读数及绘图比例增大，实际尺寸保持",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "125%",
+            "zoomVisible": true,
+            "mapScale": 1.9682835820895521,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U11b",
+          "expected": "放大后在空白处向右 24 px、向下 12 px 平移，家具保持原位",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "125%",
+            "zoomVisible": true,
+            "mapScale": 1.9682835820895521,
+            "pan": [
+              24,
+              12
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U12",
+          "expected": "缩小后比例减小，实际尺寸保持",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U13",
+          "expected": "适配重置为 100%，比例恢复",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U13b",
+          "expected": "平面 SVG 包含房间尺寸与瓶颈宽度，独立解码成功",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U14",
+          "expected": "确认前保留客厅原图，显示导入摘要",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": true,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U15",
+          "expected": "取消导入保持原布局",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U16",
+          "expected": "确认导入后恢复旋转与 80 cm 净宽",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "已载入方案，通行结果已重新计算。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17",
+          "expected": "撤销导入一次回到原布局",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17b",
+          "expected": "导入文件中旧结论为 300 cm，仍从摆位重算出 80 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "已载入方案，通行结果已重新计算。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17c",
+          "expected": "双柜尺寸不变时本组候选无解，保留 80 cm 原图",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                55,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "depth",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "试过瓶颈处单件家具的轴向平移和转向，未找到合适方案。可试换浅柜。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17d",
+          "expected": "要求 97 cm，试算桌子右移 1 cm，96.61 → 97.20 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "turn",
+            "clearance": 96.61,
+            "threshold": 97,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.300865800865801,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "+0.59 cm",
+            "pairedWidths": [
+              96.61,
+              97.2
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17e",
+          "expected": "应用右移后路线可行，门槛仍为 97 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                383,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "turn",
+            "clearance": 97.2,
+            "threshold": 97,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.300865800865801,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+0.59 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U18",
+          "expected": "带标签的名称被拒收，显示提示，原图不变",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1.4950248756218905,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "导入失败。第 1 件家具的编号、名称和类型与家具目录不匹配。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "downloads": [
+        {
+          "name": "栖尺-rotate.json",
+          "bytes": 1511,
+          "sha256": "dd45df119049460badee32a99390647dcf3fee4ad3b0cee9e738b5142928a598"
+        },
+        {
+          "name": "栖尺-rotate.json",
+          "bytes": 1511,
+          "sha256": "dd45df119049460badee32a99390647dcf3fee4ad3b0cee9e738b5142928a598"
+        },
+        {
+          "name": "栖尺-rotate-立体示意.svg",
+          "bytes": 70866,
+          "sha256": "7232c82895a530377e52ead135a7c0b4918d6f7b4f1476fdbcf05441a2442009",
+          "render": {
+            "labelText": "入户门 | 阳台 | 1.40 m | A | C | B | D",
+            "imageSize": [
+              1800,
+              1274
+            ],
+            "viewBox": "-761.514 -248 795.566 563",
+            "darkPixelsByQuadrant": [
+              2298,
+              7599,
+              2322,
+              1913
+            ],
+            "duplicateIds": 0,
+            "external": false
+          }
+        },
+        {
+          "name": "栖尺-摆放对比.svg",
+          "bytes": 50020,
+          "sha256": "ae476a27e02bac9a785e4dfe353287cf411e74bcab40bf772d52e52a5a12b16a",
+          "render": {
+            "labelText": "栖尺    /    客厅 · 旋转边柜    ·    摆放对比 | 全程净宽变化    −60 cm | 入户门 | 阳台 | 5.40 m | 3.00 m | A | B | C | D | 1.40 m | 0 | 0.5 | 1 m | 净面积  16.08 m² | 原始图纸 | 140 cm   /   要求 90 cm   ·   可通行 | 入户门 | 阳台 | 5.40 m | 3.00 m | A | B | C | D | 0.80 m | 0 | 0.5 | 1 m | 净面积  16.08 m² | 当前摆法 | 80 cm   /   要求 90 cm   ·   室内受阻 | A 橡木边柜　角度 0° → 90°，中心 (270, 30) → (270, 60) cm | 按矩形占地与通行圆直径计算。平面净宽不含转身、门扇与净高影响，现场需复尺。",
+            "imageSize": [
+              1440,
+              699
+            ],
+            "viewBox": "0 0 1440 699",
+            "darkPixelsByQuadrant": [
+              3652,
+              2543,
+              2983,
+              2140
+            ],
+            "duplicateIds": 0,
+            "external": false
+          }
+        },
+        {
+          "name": "栖尺-rotate.json",
+          "bytes": 1425,
+          "sha256": "56df41fe445665903406d681466afcaa8970c9d4798a5e029835ffe5035fcd9e"
+        },
+        {
+          "name": "栖尺-rotate.svg",
+          "bytes": 25048,
+          "sha256": "9e21149542df419751308a2363e72a0e0781cf3e34e3977ffd57bb3f3119219d",
+          "render": {
+            "labelText": "入户门 | 阳台 | 5.40 m | 3.00 m | A | B | C | D | 1.40 m | 0 | 0.5 | 1 m | 净面积  16.08 m² | 栖尺　客厅 · 旋转边柜　可通行　净宽 140 cm　要求 90 cm | 平面摆放模拟 · 以现场测量为准",
+            "imageSize": [
+              1312,
+              910
+            ],
+            "viewBox": "-58 -76 656 455",
+            "darkPixelsByQuadrant": [
+              3888,
+              2979,
+              4754,
+              3084
+            ],
+            "duplicateIds": 0,
+            "external": false
+          }
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchEmulation": true,
+      "states": [
+        {
+          "code": "U01",
+          "expected": "客厅原图，平面 100%，未选中",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U01a",
+          "expected": "原图可自动预览 140 → 80 cm，底图暂时不变",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "−60 cm",
+            "pairedWidths": [
+              140,
+              80
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U01b",
+          "expected": "应用试摆改变底图，保存快照逐字节不变",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "−60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U01c",
+          "expected": "撤销一次复原到 140 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "−60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U02",
+          "expected": "立体视图可选 A，尺寸与平面相同",
+          "actual": {
+            "activeView": "axon",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "touch-axon.png",
+            "sha256": "16515b8005fb75bb6e9f6fe559613a05ab8a018c0d9167a281d5c2ed11791e6b"
+          },
+          "ok": true
+        },
+        {
+          "code": "U03",
+          "expected": "更换朝向只改变投影，家具参数保持",
+          "actual": {
+            "activeView": "axon",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false,
+            "projectionChanged": true
+          },
+          "ok": true
+        },
+        {
+          "code": "U03b",
+          "expected": "立体 SVG 单独离线解码，家具有可见投影",
+          "actual": {
+            "activeView": "axon",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 1,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U04",
+          "expected": "切回平面，原布局完整",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-B",
+          "expected": "A 至 B 为 140 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "B",
+            "distance": "140 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-top",
+          "expected": "A 至 top 为 0 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "top",
+            "distance": "0 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-right",
+          "expected": "A 至 right 为 210 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "right",
+            "distance": "210 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-bottom",
+          "expected": "A 至 bottom 为 240 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "bottom",
+            "distance": "240 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-left",
+          "expected": "A 至 left 为 210 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "left",
+            "distance": "210 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U05-P",
+          "expected": "A 至 P 为 139 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              30,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "P",
+            "distance": "139 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U06",
+          "expected": "旋转 A 后同步测距至 B 为 80 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U07",
+          "expected": "当前方案相对原图少 60 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "−60 cm",
+            "pairedWidths": [
+              140,
+              80
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "touch-compare.png",
+            "sha256": "8af33d3c3417b24f1301c93d7ae863691043cdaa4ea4eda3067e8cda48429533"
+          },
+          "ok": true
+        },
+        {
+          "code": "U08",
+          "expected": "两图 SVG 可解码，含两个门洞组、140 和 80 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "−60 cm",
+            "pairedWidths": [
+              140,
+              80
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09",
+          "expected": "关闭对照后未改变布局",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "−60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09a",
+          "expected": "预览可通行建议，80 → 140 cm，未应用前原图保持",
+          "actual": {
+            "activeView": "plan",
+            "selected": [
+              "A"
+            ],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": [
+              270,
+              60,
+              120,
+              60
+            ],
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "B",
+            "distance": "80 cm",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "+60 cm",
+            "pairedWidths": [
+              80,
+              140
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09b",
+          "expected": "应用建议，不改变尺寸或要求",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U09c",
+          "expected": "撤销建议，回到原先受阻状态",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U10",
+          "expected": "已保存的旋转布局为基准，重置后增加 60 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "+60 cm",
+            "pairedWidths": [
+              80,
+              140
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U11",
+          "expected": "放大时读数及绘图比例增大，实际尺寸保持",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "125%",
+            "zoomVisible": true,
+            "mapScale": 0.7283131669207317,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U11b",
+          "expected": "放大后在空白处向右 24 px、向下 12 px 平移，家具保持原位",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "125%",
+            "zoomVisible": true,
+            "mapScale": 0.7283131669207317,
+            "pan": [
+              24,
+              12
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U12",
+          "expected": "缩小后比例减小，实际尺寸保持",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U13",
+          "expected": "适配重置为 100%，比例恢复",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U13b",
+          "expected": "平面 SVG 包含房间尺寸与瓶颈宽度，独立解码成功",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 4,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+60 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U14",
+          "expected": "确认前保留客厅原图，显示导入摘要",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": true,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "touch-import.png",
+            "sha256": "1913005215dcde4c8d0bdbeea471e63848fdaf4b88ad4f468db30239a6d1e240"
+          },
+          "ok": true
+        },
+        {
+          "code": "U15",
+          "expected": "取消导入保持原布局",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U16",
+          "expected": "确认导入后恢复旋转与 80 cm 净宽",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "已载入方案，通行结果已重新计算。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17",
+          "expected": "撤销导入一次回到原布局",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17b",
+          "expected": "导入文件中旧结论为 300 cm，仍从摆位重算出 80 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                60,
+                90
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "已载入方案，通行结果已重新计算。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17c",
+          "expected": "双柜尺寸不变时本组候选无解，保留 80 cm 原图",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                55,
+                0
+              ],
+              [
+                "B",
+                270,
+                245,
+                0
+              ],
+              [
+                "C",
+                449,
+                42,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "depth",
+            "clearance": 80,
+            "threshold": 90,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "试过瓶颈处单件家具的轴向平移和转向，未找到合适方案。可试换浅柜。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U17d",
+          "expected": "要求 97 cm，试算桌子右移 1 cm，96.61 → 97.20 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                382,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "turn",
+            "clearance": 96.61,
+            "threshold": 97,
+            "verdict": "室内受阻",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5446927374301676,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": true,
+            "delta": "+0.59 cm",
+            "pairedWidths": [
+              96.61,
+              97.2
+            ],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "image": {
+            "file": "touch-suggest.png",
+            "sha256": "31e53245ea7779b9ccd115c49d25470a9dc4f8e7f183e09f833b5f9ee247be6f"
+          },
+          "ok": true
+        },
+        {
+          "code": "U17e",
+          "expected": "应用右移后路线可行，门槛仍为 97 cm",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                383,
+                281,
+                0
+              ],
+              [
+                "B",
+                110,
+                35,
+                0
+              ],
+              [
+                "C",
+                490,
+                30,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "turn",
+            "clearance": 97.2,
+            "threshold": 97,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5446927374301676,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "+0.59 cm",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": null,
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        },
+        {
+          "code": "U18",
+          "expected": "带标签的名称被拒收，显示提示，原图不变",
+          "actual": {
+            "activeView": "plan",
+            "selected": [],
+            "items": [
+              [
+                "A",
+                270,
+                30,
+                0
+              ],
+              [
+                "B",
+                270,
+                250,
+                0
+              ],
+              [
+                "C",
+                459,
+                243,
+                0
+              ],
+              [
+                "D",
+                82,
+                248,
+                0
+              ]
+            ],
+            "axonUnits": 0,
+            "form": null,
+            "scene": "rotate",
+            "clearance": 140,
+            "threshold": 90,
+            "verdict": "可通行",
+            "target": "",
+            "distance": "",
+            "zoom": "100%",
+            "zoomVisible": true,
+            "mapScale": 0.5945121951219512,
+            "pan": [
+              0,
+              0
+            ],
+            "comparing": false,
+            "delta": "",
+            "pairedWidths": [],
+            "importPending": false,
+            "toast": "导入失败。第 1 件家具的编号、名称和类型与家具目录不匹配。",
+            "pageOverflow": 0,
+            "dialogOverflow": 0,
+            "online": false
+          },
+          "ok": true
+        }
+      ],
+      "downloads": [
+        {
+          "name": "栖尺-rotate.json",
+          "bytes": 1511,
+          "sha256": "dd45df119049460badee32a99390647dcf3fee4ad3b0cee9e738b5142928a598"
+        },
+        {
+          "name": "栖尺-rotate.json",
+          "bytes": 1511,
+          "sha256": "dd45df119049460badee32a99390647dcf3fee4ad3b0cee9e738b5142928a598"
+        },
+        {
+          "name": "栖尺-rotate-立体示意.svg",
+          "bytes": 70866,
+          "sha256": "7232c82895a530377e52ead135a7c0b4918d6f7b4f1476fdbcf05441a2442009",
+          "render": {
+            "labelText": "入户门 | 阳台 | 1.40 m | A | C | B | D",
+            "imageSize": [
+              1800,
+              1274
+            ],
+            "viewBox": "-761.514 -248 795.566 563",
+            "darkPixelsByQuadrant": [
+              2298,
+              7599,
+              2322,
+              1913
+            ],
+            "duplicateIds": 0,
+            "external": false
+          }
+        },
+        {
+          "name": "栖尺-摆放对比.svg",
+          "bytes": 50020,
+          "sha256": "ae476a27e02bac9a785e4dfe353287cf411e74bcab40bf772d52e52a5a12b16a",
+          "render": {
+            "labelText": "栖尺    /    客厅 · 旋转边柜    ·    摆放对比 | 全程净宽变化    −60 cm | 入户门 | 阳台 | 5.40 m | 3.00 m | A | B | C | D | 1.40 m | 0 | 0.5 | 1 m | 净面积  16.08 m² | 原始图纸 | 140 cm   /   要求 90 cm   ·   可通行 | 入户门 | 阳台 | 5.40 m | 3.00 m | A | B | C | D | 0.80 m | 0 | 0.5 | 1 m | 净面积  16.08 m² | 当前摆法 | 80 cm   /   要求 90 cm   ·   室内受阻 | A 橡木边柜　角度 0° → 90°，中心 (270, 30) → (270, 60) cm | 按矩形占地与通行圆直径计算。平面净宽不含转身、门扇与净高影响，现场需复尺。",
+            "imageSize": [
+              1440,
+              699
+            ],
+            "viewBox": "0 0 1440 699",
+            "darkPixelsByQuadrant": [
+              3652,
+              2543,
+              2983,
+              2140
+            ],
+            "duplicateIds": 0,
+            "external": false
+          }
+        },
+        {
+          "name": "栖尺-rotate.json",
+          "bytes": 1425,
+          "sha256": "56df41fe445665903406d681466afcaa8970c9d4798a5e029835ffe5035fcd9e"
+        },
+        {
+          "name": "栖尺-rotate.svg",
+          "bytes": 25048,
+          "sha256": "9e21149542df419751308a2363e72a0e0781cf3e34e3977ffd57bb3f3119219d",
+          "render": {
+            "labelText": "入户门 | 阳台 | 5.40 m | 3.00 m | A | B | C | D | 1.40 m | 0 | 0.5 | 1 m | 净面积  16.08 m² | 栖尺　客厅 · 旋转边柜　可通行　净宽 140 cm　要求 90 cm | 平面摆放模拟 · 以现场测量为准",
+            "imageSize": [
+              1312,
+              910
+            ],
+            "viewBox": "-58 -76 656 455",
+            "darkPixelsByQuadrant": [
+              3888,
+              2979,
+              4754,
+              3084
+            ],
+            "duplicateIds": 0,
+            "external": false
+          }
+        }
+      ],
+      "network": [],
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ],
+  "issues": [],
+  "chrome": "159.0.8154.113",
+  "passed": true
+}
