@@ -1,0 +1,264 @@
+{
+  "unit": "cm",
+  "coordinates": "origin: top left, x right, y down, angles clockwise, x/y at centre",
+  "plans": [
+    {
+      "id": "rotate",
+      "name": "客厅 · 旋转边柜",
+      "hint": "将边柜旋转 90°，观察通道变化。",
+      "width": 540,
+      "height": 300,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 150,
+          "width": 180
+        },
+        "exit": {
+          "y": 150,
+          "width": 180
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "承重柱",
+          "x": 54,
+          "y": 17,
+          "w": 34,
+          "d": 34,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "橡木边柜",
+          "x": 270,
+          "y": 30,
+          "w": 120,
+          "d": 60,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "B",
+          "name": "坐榻柜",
+          "x": 270,
+          "y": 250,
+          "w": 180,
+          "d": 100,
+          "angle": 0,
+          "style": "bench"
+        },
+        {
+          "id": "C",
+          "name": "圆角边桌",
+          "x": 459,
+          "y": 243,
+          "w": 76,
+          "d": 74,
+          "angle": 0,
+          "style": "table"
+        },
+        {
+          "id": "D",
+          "name": "单人沙发",
+          "x": 82,
+          "y": 248,
+          "w": 92,
+          "d": 96,
+          "angle": 0,
+          "style": "seat"
+        }
+      ]
+    },
+    {
+      "id": "depth",
+      "name": "书房 · 对向双柜",
+      "hint": "将上方书柜进深由 110 cm 调至 90 cm。",
+      "width": 540,
+      "height": 300,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 150,
+          "width": 180
+        },
+        "exit": {
+          "y": 150,
+          "width": 180
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "承重柱",
+          "x": 54,
+          "y": 17,
+          "w": 34,
+          "d": 34,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "北侧书柜",
+          "x": 270,
+          "y": 55,
+          "w": 120,
+          "d": 110,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "B",
+          "name": "南侧书柜",
+          "x": 270,
+          "y": 245,
+          "w": 180,
+          "d": 110,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "C",
+          "name": "工作桌",
+          "x": 449,
+          "y": 42,
+          "w": 108,
+          "d": 84,
+          "angle": 0,
+          "style": "table"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "name": "玄关 · 门洞避让",
+      "hint": "将鞋柜贴到入户门中央，观察入口提示。",
+      "width": 540,
+      "height": 300,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 150,
+          "width": 180
+        },
+        "exit": {
+          "y": 150,
+          "width": 180
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "承重柱",
+          "x": 455,
+          "y": 20,
+          "w": 40,
+          "d": 40,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "玄关鞋柜",
+          "x": 120,
+          "y": 30,
+          "w": 120,
+          "d": 60,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "B",
+          "name": "坐榻柜",
+          "x": 270,
+          "y": 250,
+          "w": 180,
+          "d": 100,
+          "angle": 0,
+          "style": "bench"
+        },
+        {
+          "id": "C",
+          "name": "圆角边桌",
+          "x": 459,
+          "y": 243,
+          "w": 76,
+          "d": 74,
+          "angle": 0,
+          "style": "table"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "餐厅 · 绕柱通行",
+      "hint": "通道需要绕开立柱和餐桌。试着移动餐桌。",
+      "width": 600,
+      "height": 360,
+      "threshold": 90,
+      "doors": {
+        "entry": {
+          "y": 235,
+          "width": 150
+        },
+        "exit": {
+          "y": 125,
+          "width": 170
+        }
+      },
+      "columns": [
+        {
+          "id": "P",
+          "name": "结构柱",
+          "x": 215,
+          "y": 106,
+          "w": 60,
+          "d": 96,
+          "angle": 0,
+          "style": "column"
+        }
+      ],
+      "items": [
+        {
+          "id": "A",
+          "name": "长餐桌",
+          "x": 382,
+          "y": 281,
+          "w": 160,
+          "d": 98,
+          "angle": 0,
+          "style": "table"
+        },
+        {
+          "id": "B",
+          "name": "靠墙餐柜",
+          "x": 110,
+          "y": 35,
+          "w": 132,
+          "d": 70,
+          "angle": 0,
+          "style": "oak"
+        },
+        {
+          "id": "C",
+          "name": "储物凳",
+          "x": 490,
+          "y": 30,
+          "w": 108,
+          "d": 60,
+          "angle": 0,
+          "style": "bench"
+        }
+      ]
+    }
+  ]
+}
